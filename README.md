@@ -4,8 +4,6 @@
 
 Most school donations go to the closest school or the one with the most active parents. Schools a few miles away, where most kids come from low-income families, get left out. EquityEngine finds them and plans your drop-offs.
 
-![EquityEngine donation plan](docs/screenshots/2-plan.png)
-
 ## How to use it
 
 1. **Where are you?** Type your city or ZIP, or use your location.
@@ -20,10 +18,6 @@ You get a donation plan right away:
 - how your plan compares with giving to the closest schools.
 
 Example: $1,000 near Cupertino, CA goes to two middle schools where **86%** of students are low-income. Giving to the two closest middle schools would reach schools where **14%** are.
-
-| Start | Schools near you | On a phone |
-| --- | --- | --- |
-| ![Home](docs/screenshots/1-home.png) | ![School browser](docs/screenshots/3-schools.png) | ![Mobile plan](docs/screenshots/4-mobile.png) |
 
 ## How the plan is made
 

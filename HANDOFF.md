@@ -13,8 +13,7 @@ A website that helps anyone give to the public schools near them with the most k
 ## Next steps
 
 1. Live at https://equityengine-two.vercel.app (Vercel project "equityengine"). No auto-deploy: redeploy with `cd frontend && npx vercel deploy --prod --yes`.
-2. Record the demo video and add screenshots.
-3. Add a way for schools to post current needs.
+2. Add a way for schools to post current needs.
 
 Tests: `cd frontend && npm test` (planning engine, 9 tests).
 
