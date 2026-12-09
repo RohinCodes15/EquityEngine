@@ -44,7 +44,7 @@ button { font: inherit; }
 button:focus-visible, input:focus-visible, a:focus-visible, [role="option"]:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
 
 /* Nav + hero */
-.nav { position: sticky; top: 0; z-index: 1000; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.nav { position: sticky; top: 0; z-index: 2000; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .nav-inner { max-width: 1080px; margin: 0 auto; padding: 0 16px; height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .brand { font-weight: 800; color: var(--brand); letter-spacing: -0.01em; }
 .nav-note { font-size: 14px; color: var(--muted); }
