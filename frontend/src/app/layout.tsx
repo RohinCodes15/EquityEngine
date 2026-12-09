@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata = {
   title: "EquityEngine",
-  description: "Share surplus school equipment fairly, so every district that asks gets something.",
+  description: "Find the public schools near you with the most kids in need and plan your donation.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

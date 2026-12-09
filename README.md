@@ -1,70 +1,62 @@
 # EquityEngine
 
-**Got extra stuff? Share it fairly.**
+**Give where it's needed most.**
 
-When schools give away old computers or Wi-Fi gear, the first few to ask usually get everything. EquityEngine splits it up so **every school that asks gets some**.
+Most school donations go to the closest school or the one with the most active parents. Schools a few miles away, where most kids come from low-income families, get left out. EquityEngine finds them and plans your drop-offs.
 
-Two things to try on the website:
+## How to use it
 
-1. **See it happen.** 216 real Wi-Fi boxes, 33 real school districts. Press "First come, first served" or "Fair share" and watch who gets them.
-2. **Make your own plan.** Type what you are giving away and which schools need it. You get a fair split you can copy and send.
+1. **Where are you?** Type your city or ZIP, or use your location.
+2. **What are you giving?** Laptops, books, school supply kits, winter coats or money, and how many.
+3. **Which schools?** Elementary, middle and/or high, how far you will drive, and how many drop-offs.
 
-## The result on real data
+You get a donation plan right away:
+- which schools to give to and how much each gets;
+- why: the share of each school's students from low-income families;
+- a map, address, phone number and website for every stop;
+- a one-click Google Maps route, plus copy and print;
+- how your plan compares with giving to the closest schools.
 
-A real federal surplus lot of **216 used Cisco wireless access points** can go to **33 Oklahoma school districts** that asked for about 10,600 access points.
+Example: $1,000 near Cupertino, CA goes to two middle schools where **86%** of students are low-income. Giving to the two closest middle schools would reach schools where **14%** are.
 
-| | First come, first served | EquityEngine |
-| --- | --- | --- |
-| Units shipped | 216 | 216 |
-| Districts that get equipment | **4 of 33** | **33 of 33** |
+## How the plan is made
 
-The same equipment reaches eight times as many districts.
+1. Load every public school within your distance (up to 25 miles) at the levels you picked.
+2. Rank them by the share of students eligible for free or reduced-price lunch (ties: more low-income students, then closer).
+3. Choose your top drop-offs and split the gift in proportion to each school's low-income students, never more than one item per low-income student, in whole items.
 
-## How it works
+The same split is run on the closest schools to show the difference.
 
-1. **Find the extras.** Collect lists of things schools and the government no longer need (school district surplus lists, GSA federal auctions).
-2. **Find who needs them.** Read the public requests schools file when they need equipment (USAC E-Rate Form 470, NCES school records).
-3. **Share fairly.** Make sure the school getting the least still gets as much as possible. The real data runs through a Google OR-Tools optimizer; the "make your own plan" tool uses a simple version of the same rule in the browser (hand out one item at a time to the school with the smallest share so far).
+## Data
+
+NCES Common Core of Data 2024-25 (U.S. Department of Education, public domain):
+- school directory: name, address, phone, website, level;
+- EDGE geocodes: location;
+- membership: total students;
+- free and reduced-price lunch counts.
+
+That covers **80,708 open regular public schools** in 49 states and DC. Pennsylvania and South Carolina suppressed their low-income counts for 2024-25, so they are not included.
+
+Rebuild the data with `cd backend && python -m app.data.export_schools`. It writes `frontend/public/data/`: schools in 1x1 degree map cells, plus a city and ZIP search index.
 
 ## Run it
-
-Frontend demo (no backend needed; it reads `frontend/src/data/demo.json`):
 
 ```bash
 cd frontend && npm install && npm run dev     # http://localhost:3000
 ```
 
-Backend (Python 3.11+):
-
-```bash
-cd backend && python -m venv .venv && . .venv/bin/activate && pip install -e '.[dev,ingest]'
-uvicorn app.main:app --reload                 # http://localhost:8000  (GET /demo, POST /plan)
-python -m app.demo --export ../frontend/src/data/demo.json   # regenerate the demo data
-pytest -q                                     # 624 tests
-```
+The site is fully static: no server or API keys. The map uses OpenStreetMap tiles.
 
 ## Repository
 
 ```
-frontend/          Next.js website: live example + fair share planner
-backend/app/
-  demo.py          Builds the demo comparison shown on the website
-  api/             FastAPI routes: /health, /demo, /plan
-  optimization/    The allocation engine (OR-Tools CP-SAT) and baseline methods
-  data/ingest/     Downloads and cleans each public data source
-  data/matching/   Matches surplus lots to district requests
-data/              Raw downloads, cleaned CSVs, matches and engine output
-docs/              Research log, data feasibility study and benchmark reports
+frontend/                  Next.js website
+  src/app/Planner.tsx      Location search, form, plan, school browser
+  src/app/SchoolMap.tsx    Leaflet map
+  src/lib/plan.ts          The planning engine
+  src/lib/schools.ts       Loads schools by location, distance, search
+  public/data/             Exported school data
+backend/app/data/export_schools.py   Builds public/data from NCES files
+backend/                   Earlier research: surplus-equipment matching and an OR-Tools allocation engine
+docs/                      Research log and reports from that earlier work
 ```
-
-## Honest limits
-
-- Only one device type (wireless access points) has both real surplus and real demand today. Most surplus is Chromebooks and furniture, while E-Rate demand is network gear.
-- The data has no prices or shipping costs, so the demo compares units and fairness, not cost. The engine supports budgets and costs (tested on synthetic data).
-- The GSA lot is an auction, so a real transfer would mean winning the bid.
-
-Details: [docs/reports/data_feasibility.md](docs/reports/data_feasibility.md) and [docs/research-log.md](docs/research-log.md).
-
-## Data sources
-
-NCES Common Core of Data 2024-25 (public domain), USAC E-Rate Form 470 (public domain), GSA Auctions API, and public surplus lists from Olympia SD, Eastmont SD 206 and Hilldale Public Schools. See [data/LICENSES.md](data/LICENSES.md).
