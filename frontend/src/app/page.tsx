@@ -1,9 +1,4 @@
-import Demo from "./Demo";
 import Planner from "./Planner";
-import demo from "../data/demo.json";
-import type { DemoData } from "../lib/types";
-
-const data = demo as DemoData;
 
 export default function HomePage() {
   return (
@@ -11,66 +6,50 @@ export default function HomePage() {
       <nav className="nav">
         <div className="nav-inner">
           <span className="brand">EquityEngine</span>
-          <div className="nav-links">
-            <a href="#demo">See it</a>
-            <a href="#planner">Try it</a>
-            <a href="https://github.com/RohinCodes15/EquityEngine">Code</a>
-          </div>
+          <span className="nav-note">Real data on 80,000+ U.S. public schools</span>
         </div>
       </nav>
 
       <main>
         <header className="hero">
           <h1>
-            Got extra stuff?
-            <br />
-            <span className="green">Share it fairly.</span>
+            Give where it&rsquo;s <span className="accent">needed most.</span>
           </h1>
           <p className="lede">
-            When schools give away old computers or Wi-Fi gear, the first few to ask usually get
-            everything. EquityEngine splits it so <b>every school that asks gets some</b>.
+            Most school donations go to the closest school or the one with the most active
+            parents. Schools a few miles away, where most kids come from low-income families, get
+            left out. EquityEngine finds them and plans your drop-offs.
           </p>
-          <div className="hero-stats">
-            <div>
-              <span className="hs-num">4</span>
-              <span className="hs-label">schools helped by first come, first served</span>
-            </div>
-            <span className="hs-arrow" aria-hidden="true">→</span>
-            <div>
-              <span className="hs-num green">33</span>
-              <span className="hs-label">schools helped by EquityEngine, same 216 boxes</span>
-            </div>
-          </div>
         </header>
 
-        <Demo data={data} />
         <Planner />
 
-        <section className="panel" aria-labelledby="how">
-          <p className="step-tag">3 · How it works</p>
-          <h2 id="how">Three simple steps</h2>
+        <section className="panel how" aria-labelledby="how">
+          <h2 id="how">How it works</h2>
           <ol className="steps">
             <li>
               <span className="num-badge">1</span>
-              <b>Find the extras</b>
-              <span>Lists of things schools and the government no longer need.</span>
+              <b>Find nearby schools</b>
+              <span>Every public school near you, from U.S. Department of Education records.</span>
             </li>
             <li>
               <span className="num-badge">2</span>
-              <b>Find who needs them</b>
-              <span>Public requests schools file when they need equipment.</span>
+              <b>Find the most need</b>
+              <span>We rank schools by the share of students who qualify for free or reduced-price lunch.</span>
             </li>
             <li>
               <span className="num-badge">3</span>
-              <b>Share fairly</b>
-              <span>The school getting the least still gets as much as possible.</span>
+              <b>Split it fairly</b>
+              <span>More goes to schools with more kids in need, with addresses, phone numbers and a route.</span>
             </li>
           </ol>
         </section>
 
         <footer className="foot">
-          Real data: GSA Auctions (Wi-Fi boxes), USAC E-Rate requests (schools&rsquo; needs), NCES
-          (school records). Bigger box counts are &ldquo;what if&rdquo; examples.
+          School data: NCES Common Core of Data 2024&ndash;25 (U.S. Department of Education).
+          &ldquo;Low-income&rdquo; means eligible for free or reduced-price lunch. Call a school before
+          you drop off. Pennsylvania and South Carolina did not report low-income counts for 2024&ndash;25,
+          so their schools are not included yet.
         </footer>
       </main>
     </>

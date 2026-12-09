@@ -2,31 +2,27 @@
 
 ## Purpose
 
-EquityEngine shares surplus school equipment fairly. It matches surplus lots (district surplus lists, GSA auctions) to school district requests (E-Rate Form 470) and allocates them with an OR-Tools optimizer that raises the smallest share any district gets. Keep the product simple: one clear demo that judges can understand in a minute.
+EquityEngine helps people give to the public schools near them with the most students from low-income families. Keep it simple: one page, three questions, one clear plan.
 
 ## Architecture map
 
-- `frontend/src/app/page.tsx`: the one-page site. `Demo.tsx` animates the real example (reads `frontend/src/data/demo.json`); `Planner.tsx` is the make-your-own fair share tool, using `frontend/src/lib/fair.ts`.
-- `backend/app/demo.py`: builds that JSON (`python -m app.demo --export ../frontend/src/data/demo.json`).
-- `backend/app/api/routes.py`: `GET /demo`, `POST /plan` (takes `{problem, config}`, returns a `Result`).
-- `backend/app/optimization/`: the engine (`engine.py` is the entry point, `models.py` holds the inputs, `results.py` the outputs). `baselines/` and `sweeps/` hold the comparison methods and the benchmark.
-- `backend/app/data/ingest/`: one module per data source; `run_all.py` runs them all.
-- `backend/app/data/matching/`: supply-demand matching.
-- `docs/`: research log and generated reports. Not needed to run the product.
+- `frontend/src/app/page.tsx`: the page (hero, planner, how it works).
+- `frontend/src/app/Planner.tsx`: location search, form, results, school browser.
+- `frontend/src/app/SchoolMap.tsx`: Leaflet map, loaded client-side only.
+- `frontend/src/lib/plan.ts`: the planning engine and gift types.
+- `frontend/src/lib/schools.ts`: school loading by map cell, distance, place search.
+- `frontend/public/data/`: generated data. Do not edit by hand; run `cd backend && python -m app.data.export_schools`.
+- `backend/`: data export plus the older surplus-matching research and OR-Tools engine (not used by the site).
 
 ## Conventions
 
-- Frozen pydantic models; build new values instead of mutating.
-- Quantities and costs are whole integers (CP-SAT). An unknown cost is `None`, never 0.
-- Validate external input at the API boundary.
-- Keep files small and focused.
-- Do not deploy without the owner's approval.
+- Keep the page jargon-free. Say "low-income families", not "FRL".
+- Never invent numbers. Every figure on the page comes from NCES data or the plan.
+- Keep files small and focused. Make inputs accessible (labels, keyboard support, focus rings).
 
 ## Verification
 
 ```bash
-cd backend && . .venv/bin/activate && pytest -q
 cd frontend && npm run typecheck && npm run build
+cd backend && . .venv/bin/activate && pytest -q
 ```
-
-See [HANDOFF.md](./HANDOFF.md) for current state and next steps.
