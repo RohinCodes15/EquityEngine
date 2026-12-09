@@ -30,8 +30,8 @@ from app.optimization.sweeps.analysis_md import render_markdown
 from app.optimization.sweeps.grids import DEFAULT_PLAN, BenchmarkPlan
 from app.optimization.sweeps.results import build_report, serialize
 
-JSON_PATH = ROOT / "reports" / "benchmark_results.json"
-MD_PATH = ROOT / "reports" / "benchmark_analysis.md"
+JSON_PATH = ROOT / "docs" / "reports" / "benchmark_results.json"
+MD_PATH = ROOT / "docs" / "reports" / "benchmark_analysis.md"
 
 
 def resolve_out_path(raw: str | None, allowed: Path) -> Path:

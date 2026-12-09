@@ -1,8 +1,9 @@
 import type { ReactNode } from "react";
+import "./globals.css";
 
 export const metadata = {
   title: "EquityEngine",
-  description: "School resource redistribution and procurement optimization",
+  description: "Share surplus school equipment fairly, so every district that asks gets something.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

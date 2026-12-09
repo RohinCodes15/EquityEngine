@@ -24,7 +24,7 @@ from app.optimization.engine import ModelInvalidError
 from app.optimization.loader import ROOT, LoaderError
 from app.optimization.model_builder import ModelTooLargeError
 
-REPORT_PATH = ROOT / "reports" / "baseline_results.json"
+REPORT_PATH = ROOT / "docs" / "reports" / "baseline_results.json"
 
 
 def resolve_out_path(raw: str | None) -> Path:

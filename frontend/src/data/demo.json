@@ -1,0 +1,720 @@
+{
+ "lot": {
+  "description": "Cisco Aironet 2802 Series Wireless Access Points",
+  "location": "AURORA, CO",
+  "source": "GSA Auctions (federal agencies)",
+  "real_units": 216
+ },
+ "device_type": "wireless_access_point",
+ "total_demand": 10619,
+ "districts": [
+  {
+   "id": "139769",
+   "name": "Banner School District 31",
+   "city": "El Reno",
+   "state": "OK",
+   "demand": 15,
+   "first_request": "2026-10-12"
+  },
+  {
+   "id": "139934",
+   "name": "Erick Indep School District 51",
+   "city": "Erick",
+   "state": "OK",
+   "demand": 50,
+   "first_request": "2026-11-11"
+  },
+  {
+   "id": "139920",
+   "name": "Clinton Indep School Dist 99",
+   "city": "Clinton",
+   "state": "OK",
+   "demand": 35,
+   "first_request": "2026-11-11"
+  },
+  {
+   "id": "140043",
+   "name": "Bristow Public Schools",
+   "city": "Bristow",
+   "state": "OK",
+   "demand": 220,
+   "first_request": "2026-11-14"
+  },
+  {
+   "id": "139930",
+   "name": "Cordell Indep School Dist 78",
+   "city": "Cordell",
+   "state": "OK",
+   "demand": 115,
+   "first_request": "2026-11-15"
+  },
+  {
+   "id": "139907",
+   "name": "Mangum Indep School District 1",
+   "city": "Mangum",
+   "state": "OK",
+   "demand": 82,
+   "first_request": "2026-11-16"
+  },
+  {
+   "id": "139918",
+   "name": "Waurika Indep School Dist 23",
+   "city": "Waurika",
+   "state": "OK",
+   "demand": 28,
+   "first_request": "2026-11-16"
+  },
+  {
+   "id": "140295",
+   "name": "Rock Creek School Dist I 02",
+   "city": "Bokchito",
+   "state": "OK",
+   "demand": 45,
+   "first_request": "2026-11-18"
+  },
+  {
+   "id": "140150",
+   "name": "Pryor Indep School Dist 1",
+   "city": "Pryor",
+   "state": "OK",
+   "demand": 65,
+   "first_request": "2026-11-19"
+  },
+  {
+   "id": "140052",
+   "name": "Claremore Indep School Dist 1",
+   "city": "Claremore",
+   "state": "OK",
+   "demand": 329,
+   "first_request": "2026-11-19"
+  },
+  {
+   "id": "139913",
+   "name": "Temple Indep School Dist 101",
+   "city": "Temple",
+   "state": "OK",
+   "demand": 26,
+   "first_request": "2026-11-19"
+  },
+  {
+   "id": "140408",
+   "name": "Muldrow Indep School Dist 3",
+   "city": "Muldrow",
+   "state": "OK",
+   "demand": 70,
+   "first_request": "2026-11-20"
+  },
+  {
+   "id": "16045426",
+   "name": "Inca Community Services",
+   "city": "Tishomingo",
+   "state": "OK",
+   "demand": 5,
+   "first_request": "2026-11-20"
+  },
+  {
+   "id": "139850",
+   "name": "Dickson Indep School Dist 77",
+   "city": "Ardmore",
+   "state": "OK",
+   "demand": 155,
+   "first_request": "2026-11-24"
+  },
+  {
+   "id": "140048",
+   "name": "Sequoyah Indep School Dist I6",
+   "city": "Claremore",
+   "state": "OK",
+   "demand": 5,
+   "first_request": "2026-11-24"
+  },
+  {
+   "id": "140194",
+   "name": "Morris School District",
+   "city": "Morris",
+   "state": "OK",
+   "demand": 55,
+   "first_request": "2026-11-30"
+  },
+  {
+   "id": "140253",
+   "name": "Quinton Indep School Dist 17",
+   "city": "Quinton",
+   "state": "OK",
+   "demand": 4,
+   "first_request": "2026-12-01"
+  },
+  {
+   "id": "140242",
+   "name": "Coalgate Indep School Dist 1",
+   "city": "Coalgate",
+   "state": "OK",
+   "demand": 10,
+   "first_request": "2026-12-01"
+  },
+  {
+   "id": "84982",
+   "name": "Frink-Chambers Elem School",
+   "city": "Mcalester",
+   "state": "OK",
+   "demand": 5,
+   "first_request": "2026-12-02"
+  },
+  {
+   "id": "139936",
+   "name": "Hobart Indep School Dist I 1",
+   "city": "Hobart",
+   "state": "OK",
+   "demand": 25,
+   "first_request": "2026-12-02"
+  },
+  {
+   "id": "139998",
+   "name": "Laverne Public Schools",
+   "city": "Laverne",
+   "state": "OK",
+   "demand": 10,
+   "first_request": "2026-12-02"
+  },
+  {
+   "id": "139814",
+   "name": "Sulphur Indep School Dist 1",
+   "city": "Sulphur",
+   "state": "OK",
+   "demand": 127,
+   "first_request": "2026-12-02"
+  },
+  {
+   "id": "140197",
+   "name": "Okmulgee Indep School Dist 1",
+   "city": "Okmulgee",
+   "state": "OK",
+   "demand": 150,
+   "first_request": "2026-12-03"
+  },
+  {
+   "id": "140122",
+   "name": "Union Indep School District 9",
+   "city": "Tulsa",
+   "state": "OK",
+   "demand": 312,
+   "first_request": "2026-12-03"
+  },
+  {
+   "id": "139831",
+   "name": "Oklahoma City School Dist I-89",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "demand": 7683,
+   "first_request": "2026-12-04"
+  },
+  {
+   "id": "140333",
+   "name": "Vanoss Indep School District 9",
+   "city": "Ada",
+   "state": "OK",
+   "demand": 67,
+   "first_request": "2026-12-07"
+  },
+  {
+   "id": "140041",
+   "name": "Bowring School District 7",
+   "city": "Bowring",
+   "state": "OK",
+   "demand": 3,
+   "first_request": "2026-12-07"
+  },
+  {
+   "id": "140045",
+   "name": "Catoosa Indep School Dist 2",
+   "city": "Catoosa",
+   "state": "OK",
+   "demand": 200,
+   "first_request": "2026-12-07"
+  },
+  {
+   "id": "140357",
+   "name": "Dale Indep School District 2",
+   "city": "Dale",
+   "state": "OK",
+   "demand": 4,
+   "first_request": "2026-12-07"
+  },
+  {
+   "id": "140414",
+   "name": "Roland Indep School District 5",
+   "city": "Roland",
+   "state": "OK",
+   "demand": 121,
+   "first_request": "2026-12-07"
+  },
+  {
+   "id": "154496",
+   "name": "Haywood Public School",
+   "city": "Mcalester",
+   "state": "OK",
+   "demand": 25,
+   "first_request": "2026-12-07"
+  },
+  {
+   "id": "85014",
+   "name": "Jones Academy",
+   "city": "Hartshorne",
+   "state": "OK",
+   "demand": 5,
+   "first_request": "2026-12-07"
+  },
+  {
+   "id": "17029203",
+   "name": "Epic Charter Schools",
+   "city": "Oklahoma City",
+   "state": "OK",
+   "demand": 568,
+   "first_request": "2026-12-07"
+  }
+ ],
+ "scenarios": [
+  {
+   "supply": 216,
+   "fcfs": {
+    "summary": {
+     "units": 216,
+     "districts_served": 4,
+     "min_share_pct": 0.0,
+     "shipments": 4
+    },
+    "by_district": {
+     "139769": 15,
+     "139934": 50,
+     "139920": 35,
+     "140043": 116
+    }
+   },
+   "engine": {
+    "summary": {
+     "units": 216,
+     "districts_served": 33,
+     "min_share_pct": 0.2,
+     "shipments": 33
+    },
+    "by_district": {
+     "139907": 7,
+     "140043": 17,
+     "140295": 4,
+     "84982": 1,
+     "139936": 2,
+     "140333": 6,
+     "140150": 6,
+     "139930": 9,
+     "140197": 12,
+     "139998": 1,
+     "140041": 1,
+     "139850": 12,
+     "139769": 2,
+     "139831": 17,
+     "140408": 6,
+     "140045": 16,
+     "140048": 1,
+     "140357": 1,
+     "140052": 17,
+     "139918": 3,
+     "16045426": 1,
+     "139814": 10,
+     "140253": 1,
+     "140414": 10,
+     "140122": 17,
+     "140194": 5,
+     "154496": 2,
+     "139934": 4,
+     "140242": 1,
+     "139913": 3,
+     "85014": 1,
+     "139920": 3,
+     "17029203": 17
+    }
+   }
+  },
+  {
+   "supply": 531,
+   "fcfs": {
+    "summary": {
+     "units": 531,
+     "districts_served": 7,
+     "min_share_pct": 0.0,
+     "shipments": 7
+    },
+    "by_district": {
+     "139769": 15,
+     "139934": 50,
+     "139920": 35,
+     "140043": 220,
+     "139930": 115,
+     "139907": 82,
+     "139918": 14
+    }
+   },
+   "engine": {
+    "summary": {
+     "units": 531,
+     "districts_served": 33,
+     "min_share_pct": 1.0,
+     "shipments": 33
+    },
+    "by_district": {
+     "139907": 14,
+     "140043": 33,
+     "140295": 7,
+     "84982": 1,
+     "139936": 4,
+     "140333": 11,
+     "140150": 10,
+     "139930": 18,
+     "140197": 23,
+     "139998": 2,
+     "140041": 1,
+     "139850": 24,
+     "139769": 3,
+     "139831": 80,
+     "140408": 11,
+     "140045": 30,
+     "140048": 1,
+     "140357": 1,
+     "140052": 50,
+     "139918": 5,
+     "16045426": 1,
+     "139814": 20,
+     "140253": 1,
+     "140414": 19,
+     "140122": 47,
+     "140194": 9,
+     "154496": 4,
+     "139934": 8,
+     "140242": 2,
+     "139913": 4,
+     "85014": 1,
+     "139920": 6,
+     "17029203": 80
+    }
+   }
+  },
+  {
+   "supply": 1062,
+   "fcfs": {
+    "summary": {
+     "units": 1062,
+     "districts_served": 12,
+     "min_share_pct": 0.0,
+     "shipments": 12
+    },
+    "by_district": {
+     "139769": 15,
+     "139934": 50,
+     "139920": 35,
+     "140043": 220,
+     "139930": 115,
+     "139907": 82,
+     "139918": 28,
+     "140295": 45,
+     "140150": 65,
+     "140052": 329,
+     "139913": 26,
+     "140408": 52
+    }
+   },
+   "engine": {
+    "summary": {
+     "units": 1062,
+     "districts_served": 33,
+     "min_share_pct": 3.6,
+     "shipments": 33
+    },
+    "by_district": {
+     "139907": 23,
+     "140043": 58,
+     "140295": 12,
+     "84982": 2,
+     "139936": 7,
+     "140333": 18,
+     "140150": 17,
+     "139930": 30,
+     "140197": 40,
+     "139998": 3,
+     "140041": 1,
+     "139850": 41,
+     "139769": 4,
+     "139831": 277,
+     "140408": 19,
+     "140045": 53,
+     "140048": 2,
+     "140357": 2,
+     "140052": 86,
+     "139918": 8,
+     "16045426": 2,
+     "139814": 34,
+     "140253": 2,
+     "140414": 32,
+     "140122": 82,
+     "140194": 15,
+     "154496": 7,
+     "139934": 14,
+     "140242": 3,
+     "139913": 7,
+     "85014": 2,
+     "139920": 10,
+     "17029203": 149
+    }
+   }
+  },
+  {
+   "supply": 2655,
+   "fcfs": {
+    "summary": {
+     "units": 2655,
+     "districts_served": 25,
+     "min_share_pct": 0.0,
+     "shipments": 25
+    },
+    "by_district": {
+     "139769": 15,
+     "139934": 50,
+     "139920": 35,
+     "140043": 220,
+     "139930": 115,
+     "139907": 82,
+     "139918": 28,
+     "140295": 45,
+     "140150": 65,
+     "140052": 329,
+     "139913": 26,
+     "140408": 70,
+     "16045426": 5,
+     "139850": 155,
+     "140048": 5,
+     "140194": 55,
+     "140253": 4,
+     "140242": 10,
+     "84982": 5,
+     "139936": 25,
+     "139998": 10,
+     "139814": 127,
+     "140197": 150,
+     "140122": 312,
+     "139831": 712
+    }
+   },
+   "engine": {
+    "summary": {
+     "units": 2655,
+     "districts_served": 33,
+     "min_share_pct": 16.3,
+     "shipments": 33
+    },
+    "by_district": {
+     "139907": 39,
+     "140043": 104,
+     "140295": 22,
+     "84982": 3,
+     "139936": 12,
+     "140333": 32,
+     "140150": 31,
+     "139930": 55,
+     "140197": 71,
+     "139998": 5,
+     "140041": 2,
+     "139850": 74,
+     "139769": 8,
+     "139831": 1253,
+     "140408": 34,
+     "140045": 95,
+     "140048": 3,
+     "140357": 2,
+     "140052": 156,
+     "139918": 14,
+     "16045426": 3,
+     "139814": 60,
+     "140253": 2,
+     "140414": 58,
+     "140122": 148,
+     "140194": 26,
+     "154496": 12,
+     "139934": 24,
+     "140242": 5,
+     "139913": 13,
+     "85014": 3,
+     "139920": 17,
+     "17029203": 269
+    }
+   }
+  },
+  {
+   "supply": 5310,
+   "fcfs": {
+    "summary": {
+     "units": 5310,
+     "districts_served": 25,
+     "min_share_pct": 0.0,
+     "shipments": 25
+    },
+    "by_district": {
+     "139769": 15,
+     "139934": 50,
+     "139920": 35,
+     "140043": 220,
+     "139930": 115,
+     "139907": 82,
+     "139918": 28,
+     "140295": 45,
+     "140150": 65,
+     "140052": 329,
+     "139913": 26,
+     "140408": 70,
+     "16045426": 5,
+     "139850": 155,
+     "140048": 5,
+     "140194": 55,
+     "140253": 4,
+     "140242": 10,
+     "84982": 5,
+     "139936": 25,
+     "139998": 10,
+     "139814": 127,
+     "140197": 150,
+     "140122": 312,
+     "139831": 3367
+    }
+   },
+   "engine": {
+    "summary": {
+     "units": 5310,
+     "districts_served": 33,
+     "min_share_pct": 44.4,
+     "shipments": 33
+    },
+    "by_district": {
+     "139907": 53,
+     "140043": 142,
+     "140295": 29,
+     "84982": 4,
+     "139936": 17,
+     "140333": 44,
+     "140150": 42,
+     "139930": 74,
+     "140197": 97,
+     "139998": 7,
+     "140041": 2,
+     "139850": 100,
+     "139769": 10,
+     "139831": 3408,
+     "140408": 45,
+     "140045": 129,
+     "140048": 4,
+     "140357": 3,
+     "140052": 212,
+     "139918": 18,
+     "16045426": 4,
+     "139814": 82,
+     "140253": 3,
+     "140414": 78,
+     "140122": 201,
+     "140194": 36,
+     "154496": 17,
+     "139934": 33,
+     "140242": 7,
+     "139913": 17,
+     "85014": 4,
+     "139920": 23,
+     "17029203": 365
+    }
+   }
+  },
+  {
+   "supply": 10619,
+   "fcfs": {
+    "summary": {
+     "units": 10619,
+     "districts_served": 33,
+     "min_share_pct": 100.0,
+     "shipments": 33
+    },
+    "by_district": {
+     "139769": 15,
+     "139934": 50,
+     "139920": 35,
+     "140043": 220,
+     "139930": 115,
+     "139907": 82,
+     "139918": 28,
+     "140295": 45,
+     "140150": 65,
+     "140052": 329,
+     "139913": 26,
+     "140408": 70,
+     "16045426": 5,
+     "139850": 155,
+     "140048": 5,
+     "140194": 55,
+     "140253": 4,
+     "140242": 10,
+     "84982": 5,
+     "139936": 25,
+     "139998": 10,
+     "139814": 127,
+     "140197": 150,
+     "140122": 312,
+     "139831": 7683,
+     "140333": 67,
+     "140041": 3,
+     "140045": 200,
+     "140357": 4,
+     "140414": 121,
+     "154496": 25,
+     "85014": 5,
+     "17029203": 568
+    }
+   },
+   "engine": {
+    "summary": {
+     "units": 10619,
+     "districts_served": 33,
+     "min_share_pct": 100.0,
+     "shipments": 33
+    },
+    "by_district": {
+     "139907": 82,
+     "140043": 220,
+     "140295": 45,
+     "84982": 5,
+     "139936": 25,
+     "140333": 67,
+     "140150": 65,
+     "139930": 115,
+     "140197": 150,
+     "139998": 10,
+     "140041": 3,
+     "139850": 155,
+     "139769": 15,
+     "139831": 7683,
+     "140408": 70,
+     "140045": 200,
+     "140048": 5,
+     "140357": 4,
+     "140052": 329,
+     "139918": 28,
+     "16045426": 5,
+     "139814": 127,
+     "140253": 4,
+     "140414": 121,
+     "140122": 312,
+     "140194": 55,
+     "154496": 25,
+     "139934": 50,
+     "140242": 10,
+     "139913": 26,
+     "85014": 5,
+     "139920": 35,
+     "17029203": 568
+    }
+   }
+  }
+ ]
+}
