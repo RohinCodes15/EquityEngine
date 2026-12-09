@@ -1,148 +1,151 @@
 "use client";
 
-import { useState } from "react";
-import type { DemoData, District, MethodResult } from "../lib/types";
+import { useEffect, useRef, useState } from "react";
+import { fairShare, firstCome, schoolsHelped } from "../lib/fair";
+import type { DemoData } from "../lib/types";
 
 const fmt = new Intl.NumberFormat("en-US");
+type Mode = "fcfs" | "fair";
 
-function share(units: number, demand: number): number {
-  return demand === 0 ? 0 : Math.min(100, (100 * units) / demand);
+/** "Erick Indep School District 51" -> "Erick" */
+function shortName(name: string): string {
+  const cut = name.split(/\s+(Indep|Independent|Public|School|Schools|Sch|Dist|District|ISD|Pub)\b/i)[0];
+  return cut.trim() || name;
 }
 
-function MethodCard({
-  title,
-  how,
-  result,
-  total,
-  highlight,
-}: {
-  title: string;
-  how: string;
-  result: MethodResult;
-  total: number;
-  highlight?: boolean;
-}) {
-  const s = result.summary;
-  return (
-    <div className={highlight ? "card engine" : "card"}>
-      <h3>{title}</h3>
-      <p className="how">{how}</p>
-      <div className="big">
-        {s.districts_served} <small>of {total}</small>
-      </div>
-      <p className="stat-label">districts get equipment</p>
-      <div className="minor">
-        <span>
-          <b>{fmt.format(s.units)}</b> units shipped
-        </span>
-        <span>
-          <b>{s.districts_served === total ? `${s.min_share_pct}%` : "0%"}</b> smallest share
-        </span>
-      </div>
-    </div>
-  );
+/** Slider position 0..1000 <-> boxes, on a log scale so small amounts are easy to pick. */
+function toBoxes(pos: number, max: number): number {
+  return Math.round(Math.exp((pos / 1000) * Math.log(max + 1)) - 1);
+}
+function toPos(boxes: number, max: number): number {
+  return Math.round((1000 * Math.log(boxes + 1)) / Math.log(max + 1));
 }
 
-function DistrictRow({ d, fcfs, engine }: { d: District; fcfs: number; engine: number }) {
-  return (
-    <div className="row">
-      <div>
-        <div className="name" title={d.name}>
-          {d.name}
-        </div>
-        <div className="meta">
-          {d.city}, {d.state} · asked for {fmt.format(d.demand)}
-        </div>
-      </div>
-      <div className="bars">
-        <div className="bar" aria-label={`First come, first served: ${fcfs} units`}>
-          <div className="track">
-            <div className="fill fcfs" style={{ width: `${share(fcfs, d.demand)}%` }} />
-          </div>
-          <span>{fmt.format(fcfs)}</span>
-        </div>
-        <div className="bar" aria-label={`EquityEngine: ${engine} units`}>
-          <div className="track">
-            <div className="fill engine" style={{ width: `${share(engine, d.demand)}%` }} />
-          </div>
-          <span>{fmt.format(engine)}</span>
-        </div>
-      </div>
-    </div>
-  );
+function message(mode: Mode, helped: number, other: number, total: number): string {
+  if (helped === other) return `Both rules help ${helped} of ${total} schools when there are this many boxes.`;
+  if (mode === "fair") return `Same boxes, ${helped - other} more schools helped than first come, first served (${other}).`;
+  return `${total - helped} schools got nothing. Switch to Fair share to help ${other}.`;
 }
 
 export default function Demo({ data }: { data: DemoData }) {
-  const [index, setIndex] = useState(0);
-  const scenario = data.scenarios[index];
-  const total = data.districts.length;
-  const label = (supply: number, i: number) =>
-    i === 0
-      ? `Real lot: ${fmt.format(supply)}`
-      : `${Math.round((100 * supply) / data.total_demand)}% of demand`;
+  const real = data.lot.real_units;
+  const max = data.total_demand;
+  const needs = data.districts.map((d) => d.demand);
+  const total = needs.length;
+
+  const [mode, setMode] = useState<Mode>("fair");
+  const [boxes, setBoxes] = useState(real);
+  const [given, setGiven] = useState(0); // boxes handed out so far (animated)
+  const [playing, setPlaying] = useState(false);
+  const frame = useRef(0);
+
+  useEffect(() => () => cancelAnimationFrame(frame.current), []);
+
+  const play = (target = boxes) => {
+    cancelAnimationFrame(frame.current);
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setGiven(target);
+      return;
+    }
+    setPlaying(true);
+    const start = performance.now();
+    const ms = 2600;
+    const tick = (now: number) => {
+      const t = Math.min(1, (now - start) / ms);
+      const eased = 1 - Math.pow(1 - t, 2);
+      setGiven(Math.round(target * eased));
+      if (t < 1) frame.current = requestAnimationFrame(tick);
+      else setPlaying(false);
+    };
+    frame.current = requestAnimationFrame(tick);
+  };
+
+  const pickMode = (m: Mode) => {
+    setMode(m);
+    if (given > 0) play();
+  };
+
+  const allot = mode === "fair" ? fairShare(given, needs) : firstCome(given, needs);
+  const helped = schoolsHelped(allot);
+  const done = given === boxes && given > 0 && !playing;
+  const otherHelped = schoolsHelped(mode === "fair" ? firstCome(boxes, needs) : fairShare(boxes, needs));
 
   return (
-    <section aria-labelledby="demo">
-      <h2 id="demo">Live example</h2>
-      <div className="lot">
-        <b>{fmt.format(data.lot.real_units)}</b> {data.lot.description} ({data.lot.location},{" "}
-        {data.lot.source}) can go to <b>{total}</b> Oklahoma school districts that together asked
-        for <b>{fmt.format(data.total_demand)}</b> access points.
-      </div>
-
-      <p className="stat-label" id="supply-label">
-        How much supply is available?
+    <section id="demo" className="panel" aria-labelledby="demo-title">
+      <p className="step-tag">1 · See it happen</p>
+      <h2 id="demo-title">
+        {fmt.format(boxes)} Wi-Fi boxes. {total} schools want them.
+      </h2>
+      <p className="sub">
+        Real used Wi-Fi boxes from a U.S. government sale, and real Oklahoma school districts that
+        asked for them. Pick a rule, then hand them out.
       </p>
-      <div className="chips" role="group" aria-labelledby="supply-label">
-        {data.scenarios.map((s, i) => (
-          <button
-            key={s.supply}
-            type="button"
-            className="chip"
-            aria-pressed={i === index}
-            onClick={() => setIndex(i)}
-          >
-            {label(s.supply, i)}
+
+      <div className="controls">
+        <div className="segmented" role="radiogroup" aria-label="How to hand them out">
+          <button type="button" role="radio" aria-checked={mode === "fcfs"} className={mode === "fcfs" ? "seg on-gray" : "seg"} onClick={() => pickMode("fcfs")}>
+            First come, first served
           </button>
-        ))}
+          <button type="button" role="radio" aria-checked={mode === "fair"} className={mode === "fair" ? "seg on-green" : "seg"} onClick={() => pickMode("fair")}>
+            Fair share
+          </button>
+        </div>
+        <button type="button" className="primary big-btn" onClick={() => play()} disabled={playing}>
+          {playing ? "Handing out…" : given > 0 ? "Hand them out again" : `Hand out ${fmt.format(boxes)} boxes`}
+        </button>
       </div>
 
-      <div className="compare">
-        <MethodCard
-          title="First come, first served"
-          how="Fill each request in the order it was filed until supply runs out."
-          result={scenario.fcfs}
-          total={total}
-        />
-        <MethodCard
-          title="EquityEngine"
-          how="Raise the smallest share any district gets, then ship as many units as possible."
-          result={scenario.engine}
-          total={total}
-          highlight
-        />
+      <div className="scoreboard" aria-live="polite">
+        <div>
+          <span className={mode === "fair" ? "score green" : "score"}>{helped}</span>
+          <span className="score-of">of {total} schools helped</span>
+        </div>
+        <div className="given">
+          <span className="given-num">{fmt.format(given)}</span> boxes given
+        </div>
       </div>
 
-      <div className="legend" aria-hidden="true">
-        <span>
-          <i style={{ background: "var(--fcfs)" }} />
-          First come, first served
-        </span>
-        <span>
-          <i style={{ background: "var(--engine)" }} />
-          EquityEngine
-        </span>
-        <span>Bar = share of what the district asked for. Sorted by request date.</span>
+      <div className="schools">
+        {data.districts.map((d, i) => {
+          const got = allot[i];
+          const pct = got > 0 ? Math.max(14, Math.min(100, (100 * got) / d.demand)) : 0;
+          const state = given === 0 ? "" : got > 0 ? `got ${mode}` : done ? "empty" : "";
+          return (
+            <div key={d.id} className={`school ${state}`} title={`${d.name}, ${d.city}: ${got} of ${d.demand} asked`}>
+              <span className="school-fill" style={{ height: `${pct}%` }} />
+              <span className="school-name">{shortName(d.name)}</span>
+              <span className="school-got">{given === 0 ? "–" : got}</span>
+            </div>
+          );
+        })}
       </div>
-      <div className="rows">
-        {data.districts.map((d) => (
-          <DistrictRow
-            key={d.id}
-            d={d}
-            fcfs={scenario.fcfs.by_district[d.id] ?? 0}
-            engine={scenario.engine.by_district[d.id] ?? 0}
-          />
-        ))}
+
+      <p className={done ? "callout show" : "callout"} aria-live="polite">
+        {done && message(mode, helped, otherHelped, total)}
+      </p>
+
+      <div className="slider-row">
+        <label htmlFor="boxes">What if there were more boxes?</label>
+        <input
+          id="boxes"
+          type="range"
+          min={0}
+          max={1000}
+          value={toPos(boxes, max)}
+          onChange={(e) => {
+            const b = Math.max(1, toBoxes(e.target.valueAsNumber, max));
+            cancelAnimationFrame(frame.current);
+            setPlaying(false);
+            setBoxes(b);
+            setGiven(b);
+          }}
+        />
+        <span className="slider-val">{fmt.format(boxes)}</span>
+        {boxes !== real && (
+          <button type="button" className="link-btn" onClick={() => { setBoxes(real); play(real); }}>
+            Back to real ({real})
+          </button>
+        )}
       </div>
     </section>
   );

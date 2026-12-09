@@ -6,7 +6,7 @@ EquityEngine shares surplus school equipment fairly. It matches surplus lots (di
 
 ## Architecture map
 
-- `frontend/src/app/page.tsx`, `Demo.tsx`: the one-page web demo. Reads `frontend/src/data/demo.json`.
+- `frontend/src/app/page.tsx`: the one-page site. `Demo.tsx` animates the real example (reads `frontend/src/data/demo.json`); `Planner.tsx` is the make-your-own fair share tool, using `frontend/src/lib/fair.ts`.
 - `backend/app/demo.py`: builds that JSON (`python -m app.demo --export ../frontend/src/data/demo.json`).
 - `backend/app/api/routes.py`: `GET /demo`, `POST /plan` (takes `{problem, config}`, returns a `Result`).
 - `backend/app/optimization/`: the engine (`engine.py` is the entry point, `models.py` holds the inputs, `results.py` the outputs). `baselines/` and `sweeps/` hold the comparison methods and the benchmark.
