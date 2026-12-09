@@ -262,7 +262,13 @@ export default function Planner() {
   const [loading, setLoading] = useState(false);
   const [giftId, setGiftId] = useState(GIFTS[0].id);
   const gift = GIFTS.find((g) => g.id === giftId) ?? GIFTS[0];
-  const [amount, setAmount] = useState(gift.start);
+  const [amount, setAmountRaw] = useState(gift.start);
+  const [draft, setDraft] = useState(String(gift.start)); // what is typed, may be empty
+  const setAmount = (next: number | ((a: number) => number)) => {
+    const v = typeof next === "function" ? next(amount) : next;
+    setAmountRaw(v);
+    setDraft(String(v));
+  };
   const [levels, setLevels] = useState<ReadonlySet<Level>>(new Set(gift.levels));
   const [radius, setRadius] = useState<(typeof RADII)[number]>(10);
   const [stopCount, setStopCount] = useState(3);
@@ -355,11 +361,16 @@ export default function Planner() {
                 min={1}
                 max={1000000}
                 inputMode="numeric"
-                value={amount}
-                onChange={(e) => setAmount(Math.max(1, Math.min(1000000, Math.round(e.target.valueAsNumber) || 1)))}
+                value={draft}
+                onChange={(e) => {
+                  setDraft(e.target.value);
+                  const n = Math.round(e.target.valueAsNumber);
+                  if (n >= 1) setAmountRaw(Math.min(1000000, n));
+                }}
+                onBlur={() => setDraft(String(amount))}
               />
               <button type="button" aria-label="More" onClick={() => setAmount((a) => Math.min(1000000, a + gift.step))}>+</button>
-              <span className="amount-unit">{gift.money ? "dollars" : gift.unit}</span>
+              <span className="amount-unit">{gift.money ? "dollars" : amount === 1 ? gift.unit.replace(/s$/, "") : gift.unit}</span>
             </div>
           </div>
         </div>

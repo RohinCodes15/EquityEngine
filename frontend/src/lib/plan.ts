@@ -110,5 +110,6 @@ export function closestPlan(total: number, schools: readonly School[], stops: nu
 
 export function fmtAmount(n: number, gift: Gift): string {
   const num = new Intl.NumberFormat("en-US").format(n);
-  return gift.money ? `$${num}` : `${num} ${gift.unit}`;
+  if (gift.money) return `$${num}`;
+  return `${num} ${n === 1 ? gift.unit.replace(/s$/, "") : gift.unit}`;
 }

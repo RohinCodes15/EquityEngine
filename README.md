@@ -4,6 +4,8 @@
 
 Most school donations go to the closest school or the one with the most active parents. Schools a few miles away, where most kids come from low-income families, get left out. EquityEngine finds them and plans your drop-offs.
 
+![EquityEngine donation plan](docs/screenshots/2-plan.png)
+
 ## How to use it
 
 1. **Where are you?** Type your city or ZIP, or use your location.
@@ -18,6 +20,10 @@ You get a donation plan right away:
 - how your plan compares with giving to the closest schools.
 
 Example: $1,000 near Cupertino, CA goes to two middle schools where **86%** of students are low-income. Giving to the two closest middle schools would reach schools where **14%** are.
+
+| Start | Schools near you | On a phone |
+| --- | --- | --- |
+| ![Home](docs/screenshots/1-home.png) | ![School browser](docs/screenshots/3-schools.png) | ![Mobile plan](docs/screenshots/4-mobile.png) |
 
 ## How the plan is made
 
@@ -35,7 +41,7 @@ NCES Common Core of Data 2024-25 (U.S. Department of Education, public domain):
 - membership: total students;
 - free and reduced-price lunch counts.
 
-That covers **80,708 open regular public schools** in 49 states and DC. Pennsylvania and South Carolina suppressed their low-income counts for 2024-25, so they are not included.
+That covers **80,708 open regular public schools** in 48 states, DC and four U.S. territories. Pennsylvania and South Carolina suppressed their low-income counts for 2024-25, so they are not included.
 
 Rebuild the data with `cd backend && python -m app.data.export_schools`. It writes `frontend/public/data/`: schools in 1x1 degree map cells, plus a city and ZIP search index.
 
@@ -43,6 +49,7 @@ Rebuild the data with `cd backend && python -m app.data.export_schools`. It writ
 
 ```bash
 cd frontend && npm install && npm run dev     # http://localhost:3000
+npm test                                      # planning engine tests
 ```
 
 The site is fully static: no server or API keys. The map uses OpenStreetMap tiles.
