@@ -81,7 +81,7 @@ The plan includes a map, addresses, phone numbers, websites and a one-click Goog
 ## Links
 
 - Source code: https://github.com/RohinCodes15/EquityEngine
-- Live demo: _add the deployed URL_
+- Live demo: https://equityengine-two.vercel.app
 - Demo video: _add the video link_
 
 ## External resources and AI disclosure

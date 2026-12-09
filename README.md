@@ -1,6 +1,6 @@
 # EquityEngine
 
-**Give where it's needed most.**
+**Give where it's needed most.** Live: https://equityengine-two.vercel.app
 
 Most school donations go to the closest school or the one with the most active parents. Schools a few miles away, where most kids come from low-income families, get left out. EquityEngine finds them and plans your drop-offs.
 
