@@ -1,4 +1,5 @@
 import Demo from "./Demo";
+import Planner from "./Planner";
 import demo from "../data/demo.json";
 import type { DemoData } from "../lib/types";
 
@@ -6,44 +7,72 @@ const data = demo as DemoData;
 
 export default function HomePage() {
   return (
-    <main>
-      <div className="eyebrow">EquityEngine</div>
-      <h1>Share surplus school equipment fairly.</h1>
-      <p className="lede">
-        Schools and agencies throw away working equipment while nearby districts are asking for
-        the same thing. EquityEngine matches the surplus to real requests and splits it so every
-        district that asked gets a share, not just whoever asked first.
-      </p>
-
-      <section aria-labelledby="how">
-        <h2 id="how">How it works</h2>
-        <div className="steps">
-          <div className="step">
-            <b>1. Find surplus</b>
-            <span>Collect surplus lists from school districts and federal auctions.</span>
-          </div>
-          <div className="step">
-            <b>2. Match to need</b>
-            <span>Match each lot to districts that asked for that kind of device (E-Rate requests).</span>
-          </div>
-          <div className="step">
-            <b>3. Allocate fairly</b>
-            <span>An optimizer (Google OR-Tools) gives the worst-off district the biggest share it can, then serves as many units as possible.</span>
+    <>
+      <nav className="nav">
+        <div className="nav-inner">
+          <span className="brand">EquityEngine</span>
+          <div className="nav-links">
+            <a href="#demo">See it</a>
+            <a href="#planner">Try it</a>
+            <a href="https://github.com/RohinCodes15/EquityEngine">Code</a>
           </div>
         </div>
-      </section>
+      </nav>
 
-      <Demo data={data} />
+      <main>
+        <header className="hero">
+          <h1>
+            Got extra stuff?
+            <br />
+            <span className="green">Share it fairly.</span>
+          </h1>
+          <p className="lede">
+            When schools give away old computers or Wi-Fi gear, the first few to ask usually get
+            everything. EquityEngine splits it so <b>every school that asks gets some</b>.
+          </p>
+          <div className="hero-stats">
+            <div>
+              <span className="hs-num">4</span>
+              <span className="hs-label">schools helped by first come, first served</span>
+            </div>
+            <span className="hs-arrow" aria-hidden="true">→</span>
+            <div>
+              <span className="hs-num green">33</span>
+              <span className="hs-label">schools helped by EquityEngine, same 216 boxes</span>
+            </div>
+          </div>
+        </header>
 
-      <section aria-labelledby="data">
-        <h2 id="data">About the data</h2>
-        <ul className="notes">
-          <li>Supply: a real GSA Auctions lot of used access points. Demand: real E-Rate Form 470 requests from Oklahoma school districts (FY2026–27). School records: NCES.</li>
-          <li>&ldquo;First come, first served&rdquo; serves requests in the order they were filed.</li>
-          <li>The larger supply amounts are what-if scenarios on the same districts. Only the first one is the real lot.</li>
-          <li>No real prices or shipping costs are in the data, so this demo compares units and fairness only.</li>
-        </ul>
-      </section>
-    </main>
+        <Demo data={data} />
+        <Planner />
+
+        <section className="panel" aria-labelledby="how">
+          <p className="step-tag">3 · How it works</p>
+          <h2 id="how">Three simple steps</h2>
+          <ol className="steps">
+            <li>
+              <span className="num-badge">1</span>
+              <b>Find the extras</b>
+              <span>Lists of things schools and the government no longer need.</span>
+            </li>
+            <li>
+              <span className="num-badge">2</span>
+              <b>Find who needs them</b>
+              <span>Public requests schools file when they need equipment.</span>
+            </li>
+            <li>
+              <span className="num-badge">3</span>
+              <b>Share fairly</b>
+              <span>The school getting the least still gets as much as possible.</span>
+            </li>
+          </ol>
+        </section>
+
+        <footer className="foot">
+          Real data: GSA Auctions (Wi-Fi boxes), USAC E-Rate requests (schools&rsquo; needs), NCES
+          (school records). Bigger box counts are &ldquo;what if&rdquo; examples.
+        </footer>
+      </main>
+    </>
   );
 }
