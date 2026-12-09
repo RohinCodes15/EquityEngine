@@ -1,0 +1,20 @@
+{
+  "availability_basis": "Only the heading '2025 SURPLUS LIST.' is given (year only, no date); no statement of continued availability, so historical",
+  "bytes": 379104,
+  "content_type": "application/pdf",
+  "error": null,
+  "extraction_method": "pypdf plain text, one numbered list item per line",
+  "http_status": 200,
+  "notes": null,
+  "retrieved_at": "2026-12-09T00:49:17Z",
+  "robots_allowed": true,
+  "robots_note": "robots.txt parsed with project User-Agent",
+  "rows_excluded": 52,
+  "rows_extracted": 55,
+  "rows_included": 3,
+  "sha256": "41790375d6f66cebcf68e92ab1c654916f1f97742a6e5c08bafaeae4df88f22e",
+  "source_id": "hilldale_ok_2025_surplus_list",
+  "source_url": "https://www.hilldale.k12.ok.us/vimages/shared/vnews/stories/62f3bc1079c76/2025%20SURPLUS%20LIST.pdf",
+  "status": "ok",
+  "terms_note": "Public district PDF. robots.txt disallows only survey/feedback/calendar/news browse paths; the file path is not disallowed. No terms-of-use restriction reviewed."
+}

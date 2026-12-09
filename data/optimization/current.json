@@ -1,0 +1,1528 @@
+{
+  "scenario": "current",
+  "scenario_label": "CURRENT: verified_current and candidate_current pairs only",
+  "mode": "staged",
+  "priority": [
+    "fairness",
+    "fulfillment",
+    "cost"
+  ],
+  "weights": null,
+  "floor_bps": null,
+  "entity_label": "entity_id is the requester entity (E-Rate applicant; mostly districts, not schools)",
+  "status": "OPTIMAL",
+  "stages": [
+    {
+      "name": "fairness",
+      "status": "OPTIMAL",
+      "objective": 774,
+      "best_bound": 774.0,
+      "deterministic_time": 0.003139,
+      "skipped_reason": null
+    },
+    {
+      "name": "fulfillment",
+      "status": "OPTIMAL",
+      "objective": 10403,
+      "best_bound": 10403.0,
+      "deterministic_time": 0.000325,
+      "skipped_reason": null
+    },
+    {
+      "name": "cost",
+      "status": "SKIPPED",
+      "objective": null,
+      "best_bound": null,
+      "deterministic_time": 0.0,
+      "skipped_reason": "37 option(s) in play have unknown cost; cost cannot be minimised"
+    },
+    {
+      "name": "tiebreak_tier",
+      "status": "OPTIMAL",
+      "objective": 216,
+      "best_bound": 216.0,
+      "deterministic_time": 0.000344,
+      "skipped_reason": null
+    },
+    {
+      "name": "tiebreak_geography",
+      "status": "OPTIMAL",
+      "objective": 216,
+      "best_bound": 216.0,
+      "deterministic_time": 0.000363,
+      "skipped_reason": null
+    },
+    {
+      "name": "tiebreak_request_id",
+      "status": "OPTIMAL",
+      "objective": 3351,
+      "best_bound": 3351.0,
+      "deterministic_time": 0.000384,
+      "skipped_reason": null
+    }
+  ],
+  "decisions": [
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "02dc4e72e12ae453",
+      "entity_id": "139907",
+      "device_type": "wireless_access_point",
+      "quantity": 7,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 8.5% of request (7 of 82 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (139907, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "04e43edd4918949d",
+      "entity_id": "140043",
+      "device_type": "wireless_access_point",
+      "quantity": 17,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 56.7% of request (17 of 30 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140043, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "10d4172b12c5fcd2",
+      "entity_id": "140295",
+      "device_type": "wireless_access_point",
+      "quantity": 4,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 8.9% of request (4 of 45 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140295, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "12f63106aa0e2d0b",
+      "entity_id": "84982",
+      "device_type": "wireless_access_point",
+      "quantity": 1,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 20.0% of request (1 of 5 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (84982, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "182ee0028d02616b",
+      "entity_id": "139936",
+      "device_type": "wireless_access_point",
+      "quantity": 2,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 8.0% of request (2 of 25 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (139936, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "1bad3bf51b14ac71",
+      "entity_id": "140333",
+      "device_type": "wireless_access_point",
+      "quantity": 6,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 9.0% of request (6 of 67 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140333, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "3b4ebda9e96a08da",
+      "entity_id": "140150",
+      "device_type": "wireless_access_point",
+      "quantity": 6,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 9.2% of request (6 of 65 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140150, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "40032728eaa7220c",
+      "entity_id": "139930",
+      "device_type": "wireless_access_point",
+      "quantity": 9,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 7.8% of request (9 of 115 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (139930, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "4501473b487ed21b",
+      "entity_id": "140197",
+      "device_type": "wireless_access_point",
+      "quantity": 12,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 8.0% of request (12 of 150 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140197, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "4be4619a0dce97ca",
+      "entity_id": "139998",
+      "device_type": "wireless_access_point",
+      "quantity": 1,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 10.0% of request (1 of 10 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (139998, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "4c5f3e2298ab1b1a",
+      "entity_id": "140041",
+      "device_type": "wireless_access_point",
+      "quantity": 1,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 33.3% of request (1 of 3 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140041, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "618f66b21bb136ed",
+      "entity_id": "139850",
+      "device_type": "wireless_access_point",
+      "quantity": 12,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 7.7% of request (12 of 155 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (139850, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "656768afd4432797",
+      "entity_id": "139769",
+      "device_type": "wireless_access_point",
+      "quantity": 2,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 13.3% of request (2 of 15 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (139769, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "65c8c8d909ce1195",
+      "entity_id": "139831",
+      "device_type": "wireless_access_point",
+      "quantity": 17,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "partial_fill",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 0.7% of request (17 of 2561 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (139831, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "695391468ca3cda4",
+      "entity_id": "140408",
+      "device_type": "wireless_access_point",
+      "quantity": 6,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 8.8% of request (6 of 68 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140408, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "7552a9f3a32b52e7",
+      "entity_id": "140045",
+      "device_type": "wireless_access_point",
+      "quantity": 16,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 8.0% of request (16 of 200 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140045, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "76c8a5fde9ad4669",
+      "entity_id": "140048",
+      "device_type": "wireless_access_point",
+      "quantity": 1,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 20.0% of request (1 of 5 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140048, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "79c239fbddeece83",
+      "entity_id": "140357",
+      "device_type": "wireless_access_point",
+      "quantity": 1,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 25.0% of request (1 of 4 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140357, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "8a2e3695287f7882",
+      "entity_id": "140052",
+      "device_type": "wireless_access_point",
+      "quantity": 17,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "partial_fill",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 5.2% of request (17 of 329 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140052, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "8e9c49f23b913a36",
+      "entity_id": "139918",
+      "device_type": "wireless_access_point",
+      "quantity": 3,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 10.7% of request (3 of 28 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (139918, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "93b9ac73bd670028",
+      "entity_id": "16045426",
+      "device_type": "wireless_access_point",
+      "quantity": 1,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 20.0% of request (1 of 5 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (16045426, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "97284e8c867059f4",
+      "entity_id": "139814",
+      "device_type": "wireless_access_point",
+      "quantity": 10,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 7.9% of request (10 of 127 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (139814, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "9b6ff2dd3cef7323",
+      "entity_id": "140253",
+      "device_type": "wireless_access_point",
+      "quantity": 1,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 25.0% of request (1 of 4 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140253, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "a2c60e9ed5c5532d",
+      "entity_id": "140414",
+      "device_type": "wireless_access_point",
+      "quantity": 10,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 8.3% of request (10 of 121 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140414, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "bdef2c0925e16301",
+      "entity_id": "140122",
+      "device_type": "wireless_access_point",
+      "quantity": 17,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "partial_fill",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 5.4% of request (17 of 312 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140122, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "c823fe875837ecb7",
+      "entity_id": "140194",
+      "device_type": "wireless_access_point",
+      "quantity": 5,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 9.1% of request (5 of 55 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140194, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "cccca615ea358987",
+      "entity_id": "154496",
+      "device_type": "wireless_access_point",
+      "quantity": 2,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 8.0% of request (2 of 25 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (154496, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "d0ac562e5074d927",
+      "entity_id": "139934",
+      "device_type": "wireless_access_point",
+      "quantity": 4,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 16.0% of request (4 of 25 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (139934, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "d65c39b46f4b52ea",
+      "entity_id": "140242",
+      "device_type": "wireless_access_point",
+      "quantity": 1,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 10.0% of request (1 of 10 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (140242, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "da3dac88b338a871",
+      "entity_id": "139913",
+      "device_type": "wireless_access_point",
+      "quantity": 3,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 11.5% of request (3 of 26 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (139913, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "dc554d43236f1cee",
+      "entity_id": "85014",
+      "device_type": "wireless_access_point",
+      "quantity": 1,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 20.0% of request (1 of 5 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (85014, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "ddf7a9890f2a7ca6",
+      "entity_id": "139920",
+      "device_type": "wireless_access_point",
+      "quantity": 3,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 8.6% of request (3 of 35 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (139920, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    },
+    {
+      "kind": "transfer",
+      "lot_id": "76c47171fad4b66c",
+      "offer_id": null,
+      "request_id": "e67ccd733b7e0cfc",
+      "entity_id": "17029203",
+      "device_type": "wireless_access_point",
+      "quantity": 17,
+      "unit_cost_cents": null,
+      "cost_cents": null,
+      "tier": "candidate_current",
+      "flags": [
+        "condition_unverified",
+        "equivalence_unverified",
+        "partial_fill",
+        "adjacent_state_transport"
+      ],
+      "reasons": [
+        "fills 3.0% of request (17 of 568 units)",
+        "caps at lot quantity (lot fully shipped)",
+        "fairness stage allocated for entity group (17029203, wireless_access_point); minimum guarantee 774 bps of reachable cap"
+      ]
+    }
+  ],
+  "unmet": [
+    {
+      "request_id": "02dc4e72e12ae453",
+      "entity_id": "139907",
+      "device_type": "wireless_access_point",
+      "quantity": 75,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "04e43edd4918949d",
+      "entity_id": "140043",
+      "device_type": "wireless_access_point",
+      "quantity": 13,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "10d4172b12c5fcd2",
+      "entity_id": "140295",
+      "device_type": "wireless_access_point",
+      "quantity": 41,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "12f63106aa0e2d0b",
+      "entity_id": "84982",
+      "device_type": "wireless_access_point",
+      "quantity": 4,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "182ee0028d02616b",
+      "entity_id": "139936",
+      "device_type": "wireless_access_point",
+      "quantity": 23,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "1bad3bf51b14ac71",
+      "entity_id": "140333",
+      "device_type": "wireless_access_point",
+      "quantity": 61,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "3b4ebda9e96a08da",
+      "entity_id": "140150",
+      "device_type": "wireless_access_point",
+      "quantity": 59,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "40032728eaa7220c",
+      "entity_id": "139930",
+      "device_type": "wireless_access_point",
+      "quantity": 106,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "4501473b487ed21b",
+      "entity_id": "140197",
+      "device_type": "wireless_access_point",
+      "quantity": 138,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "4be4619a0dce97ca",
+      "entity_id": "139998",
+      "device_type": "wireless_access_point",
+      "quantity": 9,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "4c5f3e2298ab1b1a",
+      "entity_id": "140041",
+      "device_type": "wireless_access_point",
+      "quantity": 2,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "618f66b21bb136ed",
+      "entity_id": "139850",
+      "device_type": "wireless_access_point",
+      "quantity": 143,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "656768afd4432797",
+      "entity_id": "139769",
+      "device_type": "wireless_access_point",
+      "quantity": 13,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "65c8c8d909ce1195",
+      "entity_id": "139831",
+      "device_type": "wireless_access_point",
+      "quantity": 2544,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "695391468ca3cda4",
+      "entity_id": "140408",
+      "device_type": "wireless_access_point",
+      "quantity": 62,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "7552a9f3a32b52e7",
+      "entity_id": "140045",
+      "device_type": "wireless_access_point",
+      "quantity": 184,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "76c8a5fde9ad4669",
+      "entity_id": "140048",
+      "device_type": "wireless_access_point",
+      "quantity": 4,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "79c239fbddeece83",
+      "entity_id": "140357",
+      "device_type": "wireless_access_point",
+      "quantity": 3,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "8a2e3695287f7882",
+      "entity_id": "140052",
+      "device_type": "wireless_access_point",
+      "quantity": 312,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "8e9c49f23b913a36",
+      "entity_id": "139918",
+      "device_type": "wireless_access_point",
+      "quantity": 25,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "93b9ac73bd670028",
+      "entity_id": "16045426",
+      "device_type": "wireless_access_point",
+      "quantity": 4,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "97284e8c867059f4",
+      "entity_id": "139814",
+      "device_type": "wireless_access_point",
+      "quantity": 117,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "9b6ff2dd3cef7323",
+      "entity_id": "140253",
+      "device_type": "wireless_access_point",
+      "quantity": 3,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "a2c60e9ed5c5532d",
+      "entity_id": "140414",
+      "device_type": "wireless_access_point",
+      "quantity": 111,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "bdef2c0925e16301",
+      "entity_id": "140122",
+      "device_type": "wireless_access_point",
+      "quantity": 295,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "c823fe875837ecb7",
+      "entity_id": "140194",
+      "device_type": "wireless_access_point",
+      "quantity": 50,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "cccca615ea358987",
+      "entity_id": "154496",
+      "device_type": "wireless_access_point",
+      "quantity": 23,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "d0ac562e5074d927",
+      "entity_id": "139934",
+      "device_type": "wireless_access_point",
+      "quantity": 21,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "d65c39b46f4b52ea",
+      "entity_id": "140242",
+      "device_type": "wireless_access_point",
+      "quantity": 9,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "da3dac88b338a871",
+      "entity_id": "139913",
+      "device_type": "wireless_access_point",
+      "quantity": 23,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "dc554d43236f1cee",
+      "entity_id": "85014",
+      "device_type": "wireless_access_point",
+      "quantity": 4,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "ddf7a9890f2a7ca6",
+      "entity_id": "139920",
+      "device_type": "wireless_access_point",
+      "quantity": 32,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "e044e13a2ce7c9a8",
+      "entity_id": "139831",
+      "device_type": "wireless_access_point",
+      "quantity": 5122,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "e67ccd733b7e0cfc",
+      "entity_id": "17029203",
+      "device_type": "wireless_access_point",
+      "quantity": 551,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "e9b202b8718d4475",
+      "entity_id": "139934",
+      "device_type": "wireless_access_point",
+      "quantity": 25,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "eaef444f641a3712",
+      "entity_id": "140043",
+      "device_type": "wireless_access_point",
+      "quantity": 190,
+      "cause": "supply_exhausted"
+    },
+    {
+      "request_id": "edf9bc558b302fb4",
+      "entity_id": "140408",
+      "device_type": "wireless_access_point",
+      "quantity": 2,
+      "cause": "supply_exhausted"
+    }
+  ],
+  "groups": [
+    {
+      "entity_id": "139769",
+      "device_type": "wireless_access_point",
+      "demand_units": 15,
+      "fulfilled_units": 2,
+      "unmet_units": 13,
+      "cap_units": 15,
+      "serviceable": true,
+      "pct_of_demand": 13.33,
+      "pct_of_cap": 13.33,
+      "fairness_bps": 1333,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "139814",
+      "device_type": "wireless_access_point",
+      "demand_units": 127,
+      "fulfilled_units": 10,
+      "unmet_units": 117,
+      "cap_units": 127,
+      "serviceable": true,
+      "pct_of_demand": 7.87,
+      "pct_of_cap": 7.87,
+      "fairness_bps": 787,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "139831",
+      "device_type": "wireless_access_point",
+      "demand_units": 7683,
+      "fulfilled_units": 17,
+      "unmet_units": 7666,
+      "cap_units": 216,
+      "serviceable": true,
+      "pct_of_demand": 0.22,
+      "pct_of_cap": 7.87,
+      "fairness_bps": 787,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "139850",
+      "device_type": "wireless_access_point",
+      "demand_units": 155,
+      "fulfilled_units": 12,
+      "unmet_units": 143,
+      "cap_units": 155,
+      "serviceable": true,
+      "pct_of_demand": 7.74,
+      "pct_of_cap": 7.74,
+      "fairness_bps": 774,
+      "is_bottleneck": true
+    },
+    {
+      "entity_id": "139907",
+      "device_type": "wireless_access_point",
+      "demand_units": 82,
+      "fulfilled_units": 7,
+      "unmet_units": 75,
+      "cap_units": 82,
+      "serviceable": true,
+      "pct_of_demand": 8.54,
+      "pct_of_cap": 8.54,
+      "fairness_bps": 853,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "139913",
+      "device_type": "wireless_access_point",
+      "demand_units": 26,
+      "fulfilled_units": 3,
+      "unmet_units": 23,
+      "cap_units": 26,
+      "serviceable": true,
+      "pct_of_demand": 11.54,
+      "pct_of_cap": 11.54,
+      "fairness_bps": 1153,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "139918",
+      "device_type": "wireless_access_point",
+      "demand_units": 28,
+      "fulfilled_units": 3,
+      "unmet_units": 25,
+      "cap_units": 28,
+      "serviceable": true,
+      "pct_of_demand": 10.71,
+      "pct_of_cap": 10.71,
+      "fairness_bps": 1071,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "139920",
+      "device_type": "wireless_access_point",
+      "demand_units": 35,
+      "fulfilled_units": 3,
+      "unmet_units": 32,
+      "cap_units": 35,
+      "serviceable": true,
+      "pct_of_demand": 8.57,
+      "pct_of_cap": 8.57,
+      "fairness_bps": 857,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "139930",
+      "device_type": "wireless_access_point",
+      "demand_units": 115,
+      "fulfilled_units": 9,
+      "unmet_units": 106,
+      "cap_units": 115,
+      "serviceable": true,
+      "pct_of_demand": 7.83,
+      "pct_of_cap": 7.83,
+      "fairness_bps": 782,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "139934",
+      "device_type": "wireless_access_point",
+      "demand_units": 50,
+      "fulfilled_units": 4,
+      "unmet_units": 46,
+      "cap_units": 50,
+      "serviceable": true,
+      "pct_of_demand": 8.0,
+      "pct_of_cap": 8.0,
+      "fairness_bps": 800,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "139936",
+      "device_type": "wireless_access_point",
+      "demand_units": 25,
+      "fulfilled_units": 2,
+      "unmet_units": 23,
+      "cap_units": 25,
+      "serviceable": true,
+      "pct_of_demand": 8.0,
+      "pct_of_cap": 8.0,
+      "fairness_bps": 800,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "139998",
+      "device_type": "wireless_access_point",
+      "demand_units": 10,
+      "fulfilled_units": 1,
+      "unmet_units": 9,
+      "cap_units": 10,
+      "serviceable": true,
+      "pct_of_demand": 10.0,
+      "pct_of_cap": 10.0,
+      "fairness_bps": 1000,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140041",
+      "device_type": "wireless_access_point",
+      "demand_units": 3,
+      "fulfilled_units": 1,
+      "unmet_units": 2,
+      "cap_units": 3,
+      "serviceable": true,
+      "pct_of_demand": 33.33,
+      "pct_of_cap": 33.33,
+      "fairness_bps": 3333,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140043",
+      "device_type": "wireless_access_point",
+      "demand_units": 220,
+      "fulfilled_units": 17,
+      "unmet_units": 203,
+      "cap_units": 216,
+      "serviceable": true,
+      "pct_of_demand": 7.73,
+      "pct_of_cap": 7.87,
+      "fairness_bps": 787,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140045",
+      "device_type": "wireless_access_point",
+      "demand_units": 200,
+      "fulfilled_units": 16,
+      "unmet_units": 184,
+      "cap_units": 200,
+      "serviceable": true,
+      "pct_of_demand": 8.0,
+      "pct_of_cap": 8.0,
+      "fairness_bps": 800,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140048",
+      "device_type": "wireless_access_point",
+      "demand_units": 5,
+      "fulfilled_units": 1,
+      "unmet_units": 4,
+      "cap_units": 5,
+      "serviceable": true,
+      "pct_of_demand": 20.0,
+      "pct_of_cap": 20.0,
+      "fairness_bps": 2000,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140052",
+      "device_type": "wireless_access_point",
+      "demand_units": 329,
+      "fulfilled_units": 17,
+      "unmet_units": 312,
+      "cap_units": 216,
+      "serviceable": true,
+      "pct_of_demand": 5.17,
+      "pct_of_cap": 7.87,
+      "fairness_bps": 787,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140122",
+      "device_type": "wireless_access_point",
+      "demand_units": 312,
+      "fulfilled_units": 17,
+      "unmet_units": 295,
+      "cap_units": 216,
+      "serviceable": true,
+      "pct_of_demand": 5.45,
+      "pct_of_cap": 7.87,
+      "fairness_bps": 787,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140150",
+      "device_type": "wireless_access_point",
+      "demand_units": 65,
+      "fulfilled_units": 6,
+      "unmet_units": 59,
+      "cap_units": 65,
+      "serviceable": true,
+      "pct_of_demand": 9.23,
+      "pct_of_cap": 9.23,
+      "fairness_bps": 923,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140194",
+      "device_type": "wireless_access_point",
+      "demand_units": 55,
+      "fulfilled_units": 5,
+      "unmet_units": 50,
+      "cap_units": 55,
+      "serviceable": true,
+      "pct_of_demand": 9.09,
+      "pct_of_cap": 9.09,
+      "fairness_bps": 909,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140197",
+      "device_type": "wireless_access_point",
+      "demand_units": 150,
+      "fulfilled_units": 12,
+      "unmet_units": 138,
+      "cap_units": 150,
+      "serviceable": true,
+      "pct_of_demand": 8.0,
+      "pct_of_cap": 8.0,
+      "fairness_bps": 800,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140242",
+      "device_type": "wireless_access_point",
+      "demand_units": 10,
+      "fulfilled_units": 1,
+      "unmet_units": 9,
+      "cap_units": 10,
+      "serviceable": true,
+      "pct_of_demand": 10.0,
+      "pct_of_cap": 10.0,
+      "fairness_bps": 1000,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140253",
+      "device_type": "wireless_access_point",
+      "demand_units": 4,
+      "fulfilled_units": 1,
+      "unmet_units": 3,
+      "cap_units": 4,
+      "serviceable": true,
+      "pct_of_demand": 25.0,
+      "pct_of_cap": 25.0,
+      "fairness_bps": 2500,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140295",
+      "device_type": "wireless_access_point",
+      "demand_units": 45,
+      "fulfilled_units": 4,
+      "unmet_units": 41,
+      "cap_units": 45,
+      "serviceable": true,
+      "pct_of_demand": 8.89,
+      "pct_of_cap": 8.89,
+      "fairness_bps": 888,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140333",
+      "device_type": "wireless_access_point",
+      "demand_units": 67,
+      "fulfilled_units": 6,
+      "unmet_units": 61,
+      "cap_units": 67,
+      "serviceable": true,
+      "pct_of_demand": 8.96,
+      "pct_of_cap": 8.96,
+      "fairness_bps": 895,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140357",
+      "device_type": "wireless_access_point",
+      "demand_units": 4,
+      "fulfilled_units": 1,
+      "unmet_units": 3,
+      "cap_units": 4,
+      "serviceable": true,
+      "pct_of_demand": 25.0,
+      "pct_of_cap": 25.0,
+      "fairness_bps": 2500,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140408",
+      "device_type": "wireless_access_point",
+      "demand_units": 70,
+      "fulfilled_units": 6,
+      "unmet_units": 64,
+      "cap_units": 70,
+      "serviceable": true,
+      "pct_of_demand": 8.57,
+      "pct_of_cap": 8.57,
+      "fairness_bps": 857,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "140414",
+      "device_type": "wireless_access_point",
+      "demand_units": 121,
+      "fulfilled_units": 10,
+      "unmet_units": 111,
+      "cap_units": 121,
+      "serviceable": true,
+      "pct_of_demand": 8.26,
+      "pct_of_cap": 8.26,
+      "fairness_bps": 826,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "154496",
+      "device_type": "wireless_access_point",
+      "demand_units": 25,
+      "fulfilled_units": 2,
+      "unmet_units": 23,
+      "cap_units": 25,
+      "serviceable": true,
+      "pct_of_demand": 8.0,
+      "pct_of_cap": 8.0,
+      "fairness_bps": 800,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "16045426",
+      "device_type": "wireless_access_point",
+      "demand_units": 5,
+      "fulfilled_units": 1,
+      "unmet_units": 4,
+      "cap_units": 5,
+      "serviceable": true,
+      "pct_of_demand": 20.0,
+      "pct_of_cap": 20.0,
+      "fairness_bps": 2000,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "17029203",
+      "device_type": "wireless_access_point",
+      "demand_units": 568,
+      "fulfilled_units": 17,
+      "unmet_units": 551,
+      "cap_units": 216,
+      "serviceable": true,
+      "pct_of_demand": 2.99,
+      "pct_of_cap": 7.87,
+      "fairness_bps": 787,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "84982",
+      "device_type": "wireless_access_point",
+      "demand_units": 5,
+      "fulfilled_units": 1,
+      "unmet_units": 4,
+      "cap_units": 5,
+      "serviceable": true,
+      "pct_of_demand": 20.0,
+      "pct_of_cap": 20.0,
+      "fairness_bps": 2000,
+      "is_bottleneck": false
+    },
+    {
+      "entity_id": "85014",
+      "device_type": "wireless_access_point",
+      "demand_units": 5,
+      "fulfilled_units": 1,
+      "unmet_units": 4,
+      "cap_units": 5,
+      "serviceable": true,
+      "pct_of_demand": 20.0,
+      "pct_of_cap": 20.0,
+      "fairness_bps": 2000,
+      "is_bottleneck": false
+    }
+  ],
+  "unserviceable_groups": [],
+  "min_fairness_bps": 774,
+  "bottleneck_group": {
+    "entity_id": "139850",
+    "device_type": "wireless_access_point"
+  },
+  "lots": [
+    {
+      "lot_id": "76c47171fad4b66c",
+      "device_type": "wireless_access_point",
+      "quantity": 216,
+      "shipped": 216,
+      "remaining": 0
+    }
+  ],
+  "offers": [],
+  "costs": {
+    "known_cost_cents": 0,
+    "units_with_unknown_cost": 216,
+    "cost_complete": false,
+    "total_cost_cents": null,
+    "cost_stage_ran": false
+  },
+  "objective_breakdown": null,
+  "zero_slack_constraints": [
+    {
+      "family": "inventory",
+      "name": "76c47171fad4b66c",
+      "detail": "all 216 units shipped"
+    }
+  ],
+  "total_demand_units": 10619,
+  "units_transferred": 216,
+  "units_purchased": 0,
+  "units_unmet": 10403,
+  "warnings": [
+    "37 transfer/purchase option(s) in play have unknown cost (lots: ['76c47171fad4b66c'], offers: []); unknown cost is never treated as 0. The cost stage is skipped, known_cost_cents covers only decisions with a known cost, and 216 planned unit(s) have unknown cost.",
+    "33 decision(s) (216 units) carry condition_unverified: condition of the supply is not verified.",
+    "29 decision(s) (179 units) carry equivalence_unverified: the requester has not accepted the supply as equivalent.",
+    "Allocations are whole units, so whole-unit rounding favours small requests when several requester entities compete for scarce supply.",
+    "Lot 76c47171fad4b66c is split into 33 shipments; no fixed shipping cost is modelled, so many tiny shipments are not penalised."
+  ],
+  "infeasibility_core": null,
+  "budget_check": null
+}

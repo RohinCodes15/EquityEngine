@@ -1,0 +1,20 @@
+{
+  "availability_basis": "Memo dated 2020-06-08 asks the board to authorize surplus; nothing states the items remain available, so all rows are historical",
+  "bytes": 628709,
+  "content_type": "application/pdf",
+  "error": null,
+  "extraction_method": "pypdf visitor_text x/y fragments; column anchors from header x positions; tech asset rows aggregated by model",
+  "http_status": 200,
+  "notes": "pages with /Rotate set (19,20) were not extracted: text order unreliable; unattached continuation text left over: 0",
+  "retrieved_at": "2026-12-09T00:49:19Z",
+  "robots_allowed": true,
+  "robots_note": "robots.txt returned 404 (no rules; treated as allowed)",
+  "rows_excluded": 286,
+  "rows_extracted": 365,
+  "rows_included": 79,
+  "sha256": "c6ff32e0619c6ce877a53321e25787cf6b360a40ee3c3fb80f4fd8901e8fb04a",
+  "source_id": "eastmont_206_surplus_2020_06_08",
+  "source_url": "https://www.eastmont206.org/school-board/files/documents/Agendas%20and%20Minutes/2020/June%208-Surplus%20Memo%20and%20Lists.pdf",
+  "status": "ok",
+  "terms_note": "Public board packet PDF. robots.txt on the host returned an error page (no rules), treated as allowed. No terms-of-use restriction reviewed."
+}

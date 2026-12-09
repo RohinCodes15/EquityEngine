@@ -1,0 +1,20 @@
+{
+  "availability_basis": "Page states 'Items Available until 6-27-26'; availability is current only if that date is on or after the retrieval date",
+  "bytes": 261839,
+  "content_type": "text/html; charset=UTF-8",
+  "error": null,
+  "extraction_method": "stdlib html.parser over the single <table> (5 cells per row)",
+  "http_status": 200,
+  "notes": null,
+  "retrieved_at": "2026-12-09T00:49:15Z",
+  "robots_allowed": true,
+  "robots_note": "robots.txt parsed with project User-Agent",
+  "rows_excluded": 13,
+  "rows_extracted": 21,
+  "rows_included": 8,
+  "sha256": "69d255612004910707dbcbd6acdd746acc64895747c42cbd11335afc80b6e43d",
+  "source_id": "olympia_sd_surplus_items",
+  "source_url": "https://osd.wednet.edu/surplus-items",
+  "status": "ok",
+  "terms_note": "Public district page; robots.txt allows all with Crawl-delay 5 (honored). No terms-of-use restriction on automated access was reviewed beyond robots.txt. The lead URL .../departments/support_services_department/surplus_items now redirects to a department index page; this URL is the live location of the same list."
+}

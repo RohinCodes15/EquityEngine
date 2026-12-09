@@ -1,0 +1,14 @@
+{
+  "content_type": "application/x-zip-compressed",
+  "error": null,
+  "final_url": "https://nces.ed.gov/programs/edge/data/EDGE_GEOCODE_PUBLICSCH_2425.zip",
+  "http_status": 200,
+  "raw_file": "data/raw/nces_edge_geocode_2425/EDGE_GEOCODE_PUBLICSCH_2425.zip",
+  "retrieved_at": "2026-12-09T01:23:35Z",
+  "robots_allowed": true,
+  "robots_note": "robots.txt parsed with project User-Agent",
+  "sha256": "9dc51ecd5cdf6e38bdb679f7ac95e2bf73ee3fb48718b8612cf830800cffb288",
+  "size": 30448565,
+  "source_id": "nces_edge_geocode_2425",
+  "source_url": "https://nces.ed.gov/programs/edge/data/EDGE_GEOCODE_PUBLICSCH_2425.zip"
+}

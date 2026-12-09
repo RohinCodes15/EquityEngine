@@ -1,0 +1,116 @@
+{
+  "as_of": "2026-12-09",
+  "demand_by_device_type": {
+    "firewall": {
+      "records": 264,
+      "units": 623
+    },
+    "network_switch": {
+      "records": 601,
+      "units": 24172
+    },
+    "other_unclassified": {
+      "records": 949,
+      "units": 94872
+    },
+    "router": {
+      "records": 27,
+      "units": 100
+    },
+    "wireless_access_point": {
+      "records": 487,
+      "units": 63813
+    }
+  },
+  "demand_requests": 2328,
+  "demand_units": 183580,
+  "inventory_by_device_type": {
+    "chair": {
+      "records": 14,
+      "units": 77
+    },
+    "charging_cart": {
+      "records": 2,
+      "units": 2
+    },
+    "chromebook": {
+      "records": 5,
+      "units": 903
+    },
+    "computer_mixed": {
+      "records": 1,
+      "units": 117
+    },
+    "desk": {
+      "records": 5,
+      "units": 28
+    },
+    "desktop": {
+      "records": 1,
+      "units": 12
+    },
+    "display": {
+      "records": 4,
+      "units": 18
+    },
+    "other_unclassified": {
+      "records": 43,
+      "units": 117
+    },
+    "printer": {
+      "records": 5,
+      "units": 5
+    },
+    "shelving": {
+      "records": 3,
+      "units": 9
+    },
+    "table": {
+      "records": 14,
+      "units": 108
+    },
+    "tablet": {
+      "records": 1,
+      "units": 16
+    },
+    "voip_phone": {
+      "records": 23,
+      "units": 7728
+    },
+    "wireless_access_point": {
+      "records": 1,
+      "units": 216
+    }
+  },
+  "inventory_records": 122,
+  "inventory_units": 9356,
+  "rejections": {
+    "device_type_mismatch": 108454,
+    "device_type_unclassified": 175075,
+    "geo_distant": 153,
+    "spec_brand_required_mismatch": 25
+  },
+  "relaxed_condition_verified_pairs": 5,
+  "tiers": {
+    "candidate_current": {
+      "demand_units_in_pairs": 10619,
+      "distinct_demand_requests": 37,
+      "distinct_supply_records": 1,
+      "pairs": 37
+    },
+    "historical_replay": {
+      "demand_units_in_pairs": 28570,
+      "distinct_demand_requests": 272,
+      "distinct_supply_records": 1,
+      "pairs": 272
+    },
+    "verified_current": {
+      "demand_units_in_pairs": 0,
+      "distinct_demand_requests": 0,
+      "distinct_supply_records": 0,
+      "pairs": 0
+    }
+  },
+  "unmatched_demand_requests": 2019,
+  "unmatched_inventory_records": 121
+}

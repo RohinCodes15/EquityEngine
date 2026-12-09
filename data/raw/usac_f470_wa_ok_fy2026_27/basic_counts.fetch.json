@@ -1,0 +1,14 @@
+{
+  "content_type": "application/json;charset=utf-8",
+  "error": null,
+  "final_url": "https://opendata.usac.org/resource/jp7a-89nd.json",
+  "http_status": 200,
+  "raw_file": "data/raw/usac_f470_wa_ok_fy2026_27/basic_counts.json",
+  "retrieved_at": "2026-12-09T01:32:18Z",
+  "robots_allowed": true,
+  "robots_note": "robots.txt parsed with project User-Agent",
+  "sha256": "714eae536c6b7dc9e67d559e549e8c3d5f30483971ecd31787ed6ce7afd84ecb",
+  "size": 694,
+  "source_id": "usac_f470_wa_ok_fy2026_27",
+  "source_url": "https://opendata.usac.org/resource/jp7a-89nd.json?%24query=select%20funding_year%2C%20billed_entity_state%2C%20f470_status%2C%20count%28%2A%29%20as%20n%20where%20billed_entity_state%20in%20%28%27WA%27%2C%20%27OK%27%29%20and%20funding_year%20in%20%28%272026%27%2C%20%272027%27%29%20group%20by%20funding_year%2C%20billed_entity_state%2C%20f470_status%20order%20by%20funding_year%2C%20billed_entity_state%2C%20f470_status%20limit%2050000"
+}

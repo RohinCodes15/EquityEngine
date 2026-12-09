@@ -1,0 +1,376 @@
+{
+  "category_overlap": {
+    "audio_visual": {
+      "demand_all": {
+        "records": 0,
+        "units": 0
+      },
+      "demand_comparable": {
+        "records": 0,
+        "units": 0
+      },
+      "demand_comparable_outstanding": {
+        "records": 0,
+        "units": 0
+      },
+      "inventory": {
+        "records": 13,
+        "units": 34
+      }
+    },
+    "computers_it": {
+      "demand_all": {
+        "records": 1115,
+        "units": 88085
+      },
+      "demand_comparable": {
+        "records": 1115,
+        "units": 88085
+      },
+      "demand_comparable_outstanding": {
+        "records": 105,
+        "units": 13338
+      },
+      "inventory": {
+        "records": 36,
+        "units": 8985
+      }
+    },
+    "facility_kitchen_hvac": {
+      "demand_all": {
+        "records": 0,
+        "units": 0
+      },
+      "demand_comparable": {
+        "records": 0,
+        "units": 0
+      },
+      "demand_comparable_outstanding": {
+        "records": 0,
+        "units": 0
+      },
+      "inventory": {
+        "records": 8,
+        "units": 15
+      }
+    },
+    "furniture": {
+      "demand_all": {
+        "records": 0,
+        "units": 0
+      },
+      "demand_comparable": {
+        "records": 0,
+        "units": 0
+      },
+      "demand_comparable_outstanding": {
+        "records": 0,
+        "units": 0
+      },
+      "inventory": {
+        "records": 55,
+        "units": 285
+      }
+    },
+    "other": {
+      "demand_all": {
+        "records": 1213,
+        "units": 95495
+      },
+      "demand_comparable": {
+        "records": 0,
+        "units": 0
+      },
+      "demand_comparable_outstanding": {
+        "records": 0,
+        "units": 0
+      },
+      "inventory": {
+        "records": 0,
+        "units": 0
+      }
+    },
+    "science_shop_lab": {
+      "demand_all": {
+        "records": 0,
+        "units": 0
+      },
+      "demand_comparable": {
+        "records": 0,
+        "units": 0
+      },
+      "demand_comparable_outstanding": {
+        "records": 0,
+        "units": 0
+      },
+      "inventory": {
+        "records": 10,
+        "units": 37
+      }
+    }
+  },
+  "field_gaps": {
+    "blocking_gaps": [
+      "demand has no price (USAC Form 470 carries none); only quantity and a generic function such as 'Switches And Necessary Software And Licenses'",
+      "demand has no make/model or condition requirement; inventory make_model is mostly null and condition_class is mostly 'unknown'",
+      "comparable demand is E-Rate Category 2 network equipment (switches, access points, firewalls, routers); the keyword classifier maps it to computers_it, but surplus inventory computers_it is Chromebooks, phones and desktops, so units are not interchangeable without a finer item type",
+      "inventory records carry only a publisher name (and free-text location); no ncessch or leaid, except through the three publisher-to-LEAID mappings; GSA lots have no LEAID",
+      "only 15 of 2328 demand records join to an NCES school (district-level applicants dominate); 1702 join to a LEAID by source codes or an exact unique name",
+      "demand status is only the 28-day minimum bidding window: 'outstanding_per_source' means that window is not over, not that equipment is still needed"
+    ],
+    "demand_comparable_with_leaid": 815,
+    "demand_comparable_with_ncessch": 4,
+    "demand_null_counts": {
+      "expiration_date": 0,
+      "leaid": 626,
+      "ncessch": 2313,
+      "quantity": 0,
+      "total_price": 2328,
+      "unit_price": 2328
+    },
+    "demand_records": 2328,
+    "distinct_comparable_function_texts": 3
+  },
+  "geography": {
+    "demand_comparable_by_state": {
+      "OK": {
+        "records": 778,
+        "units": 53003
+      },
+      "WA": {
+        "records": 337,
+        "units": 35082
+      }
+    },
+    "demand_comparable_distinct_leaids": 341,
+    "demand_comparable_with_leaid": 815,
+    "inventory_by_leaid_surplus_publishers": {
+      "4014520": {
+        "records": 3,
+        "units": 18
+      },
+      "5302310": {
+        "records": 79,
+        "units": 1220
+      },
+      "5306180": {
+        "records": 8,
+        "units": 24
+      }
+    },
+    "inventory_by_state": {
+      "AR": {
+        "records": 1,
+        "units": 2
+      },
+      "CO": {
+        "records": 2,
+        "units": 223
+      },
+      "IA": {
+        "records": 2,
+        "units": 119
+      },
+      "LA": {
+        "records": 1,
+        "units": 8
+      },
+      "OK": {
+        "records": 3,
+        "units": 18
+      },
+      "TX": {
+        "records": 23,
+        "units": 7728
+      },
+      "UT": {
+        "records": 1,
+        "units": 12
+      },
+      "VA": {
+        "records": 2,
+        "units": 2
+      },
+      "WA": {
+        "records": 87,
+        "units": 1244
+      }
+    },
+    "inventory_records_without_leaid": 32,
+    "leaids_with_both": [
+      "4014520",
+      "5302310"
+    ],
+    "states_with_both": [
+      "OK",
+      "WA"
+    ]
+  },
+  "surplus_district_demand": {
+    "4014520": {
+      "demand_joined_by_leaid": {
+        "all": {
+          "records": 6,
+          "units": 512
+        },
+        "by_category": {
+          "computers_it": {
+            "records": 4,
+            "units": 277
+          },
+          "other": {
+            "records": 2,
+            "units": 235
+          }
+        },
+        "by_status": {
+          "historical": 6
+        },
+        "comparable": {
+          "records": 4,
+          "units": 277
+        },
+        "outstanding_comparable": {
+          "records": 0,
+          "units": 0
+        },
+        "requester_names": [
+          "Hilldale School District"
+        ]
+      },
+      "inventory_by_category": {
+        "furniture": {
+          "records": 2,
+          "units": 15
+        },
+        "science_shop_lab": {
+          "records": 1,
+          "units": 3
+        }
+      },
+      "name_mentions_not_joined": {
+        "note": "requester name contains the district token but the record is NOT joined to this LEAID; descriptive only, not evidence of a match",
+        "records": 0,
+        "requester_names": []
+      },
+      "publisher": "Hilldale Public Schools",
+      "schools_in_directory": 3
+    },
+    "5302310": {
+      "demand_joined_by_leaid": {
+        "all": {
+          "records": 4,
+          "units": 708
+        },
+        "by_category": {
+          "computers_it": {
+            "records": 3,
+            "units": 706
+          },
+          "other": {
+            "records": 1,
+            "units": 2
+          }
+        },
+        "by_status": {
+          "historical": 4
+        },
+        "comparable": {
+          "records": 3,
+          "units": 706
+        },
+        "outstanding_comparable": {
+          "records": 0,
+          "units": 0
+        },
+        "requester_names": [
+          "Eastmont School District 206"
+        ]
+      },
+      "inventory_by_category": {
+        "audio_visual": {
+          "records": 11,
+          "units": 24
+        },
+        "computers_it": {
+          "records": 9,
+          "units": 907
+        },
+        "facility_kitchen_hvac": {
+          "records": 1,
+          "units": 1
+        },
+        "furniture": {
+          "records": 52,
+          "units": 258
+        },
+        "science_shop_lab": {
+          "records": 6,
+          "units": 30
+        }
+      },
+      "name_mentions_not_joined": {
+        "note": "requester name contains the district token but the record is NOT joined to this LEAID; descriptive only, not evidence of a match",
+        "records": 0,
+        "requester_names": []
+      },
+      "publisher": "Eastmont School District 206",
+      "schools_in_directory": 12
+    },
+    "5306180": {
+      "demand_joined_by_leaid": {
+        "all": {
+          "records": 0,
+          "units": 0
+        },
+        "by_category": {},
+        "by_status": {},
+        "comparable": {
+          "records": 0,
+          "units": 0
+        },
+        "outstanding_comparable": {
+          "records": 0,
+          "units": 0
+        },
+        "requester_names": []
+      },
+      "inventory_by_category": {
+        "computers_it": {
+          "records": 1,
+          "units": 16
+        },
+        "facility_kitchen_hvac": {
+          "records": 6,
+          "units": 7
+        },
+        "science_shop_lab": {
+          "records": 1,
+          "units": 1
+        }
+      },
+      "name_mentions_not_joined": {
+        "note": "requester name contains the district token but the record is NOT joined to this LEAID; descriptive only, not evidence of a match",
+        "records": 0,
+        "requester_names": []
+      },
+      "publisher": "Olympia School District",
+      "schools_in_directory": 20
+    }
+  },
+  "unit_semantics": {
+    "aggregation": "a demand quantity is the total for one Form 470 service line, which may cover several entities of the billed district, not one school",
+    "comparable_units": {
+      "Each": 1115
+    },
+    "demand_lines_with_entities_served": 449,
+    "demand_quantity": "positive integer from the source 'quantity' field, null when absent",
+    "demand_units": {
+      "Each": 2328
+    },
+    "inventory_quantity": "positive integer count of items per row",
+    "inventory_rows": 122,
+    "price": "no unit or total price in either demand or inventory; per-unit vs total cannot be distinguished or compared",
+    "whole_integers_only": true
+  }
+}

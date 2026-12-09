@@ -1,0 +1,14 @@
+{
+  "content_type": "application/json;charset=utf-8",
+  "error": null,
+  "final_url": "https://opendata.usac.org/resource/7i5i-83qf.json",
+  "http_status": 200,
+  "raw_file": "data/raw/usac_f470_wa_ok_fy2026_27/entities_012.json",
+  "retrieved_at": "2026-12-09T01:33:43Z",
+  "robots_allowed": true,
+  "robots_note": "robots.txt parsed with project User-Agent",
+  "sha256": "aa66defdac44ec3668048dfa84aeb6c8c22bd3deb945621d0f2e2d737049b31e",
+  "size": 7417,
+  "source_id": "usac_f470_wa_ok_fy2026_27",
+  "source_url": "https://opendata.usac.org/resource/7i5i-83qf.json?%24query=select%20entity_number%2C%20entity_name%2C%20entity_type%2C%20physical_city%2C%20physical_state%2C%20physical_zipcode%2C%20nces_public_state_code%2C%20nces_public_district_code%2C%20nces_public_building_code%2C%20public_school_district%2C%20public_school%20where%20entity_number%20in%20%28%2717032493%27%2C%20%2717033449%27%2C%20%2717035635%27%2C%20%2717037340%27%2C%20%2717047465%27%2C%20%2717047593%27%2C%20%2717048421%27%2C%20%2717048435%27%2C%20%2717049975%27%2C%20%27171830%27%2C%20%27197876%27%2C%20%27200244%27%2C%20%27217102%27%2C%20%27225621%27%2C%20%27230963%27%2C%20%27232051%27%2C%20%27235520%27%2C%20%2783454%27%2C%20%2783468%27%2C%20%2783596%27%2C%20%2783673%27%2C%20%2783725%27%2C%20%2783881%27%2C%20%2784210%27%2C%20%2784599%27%2C%20%2784670%27%2C%20%2784826%27%2C%20%2784827%27%2C%20%2784954%27%2C%20%2784982%27%2C%20%2785014%27%2C%20%2785123%27%29%20order%20by%20entity_number%20limit%2050000"
+}

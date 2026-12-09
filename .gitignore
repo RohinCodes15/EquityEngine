@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Node
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+
+# Environment and secrets
+.env
+.env.*
+
+# Tooling output
+graphify-out/
+
+# OS
+.DS_Store
+.playwright-mcp/
+.claude/
+# Over GitHub 100MB limit; re-download via backend ingest (fetch.json kept)
+data/raw/nces_ccd_membership_2425/*.zip

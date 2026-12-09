@@ -1,0 +1,148 @@
+{
+  "by_availability": {
+    "current": 32,
+    "historical": 90
+  },
+  "by_category": {
+    "audio_visual": 13,
+    "computers_it": 36,
+    "facility_kitchen_hvac": 8,
+    "furniture": 55,
+    "science_shop_lab": 10
+  },
+  "by_source": {
+    "eastmont_206_surplus_2020_06_08": {
+      "availability": {
+        "historical": 79
+      },
+      "categories": {
+        "audio_visual": 11,
+        "computers_it": 9,
+        "facility_kitchen_hvac": 1,
+        "furniture": 52,
+        "science_shop_lab": 6
+      },
+      "rows_excluded": 286,
+      "rows_extracted": 365,
+      "rows_included": 79,
+      "status": "ok"
+    },
+    "gsa_auctions_active": {
+      "availability": {
+        "current": 32
+      },
+      "categories": {
+        "audio_visual": 2,
+        "computers_it": 26,
+        "facility_kitchen_hvac": 1,
+        "furniture": 1,
+        "science_shop_lab": 2
+      },
+      "rows_excluded": 14,
+      "rows_extracted": 46,
+      "rows_included": 32,
+      "status": "ok"
+    },
+    "hilldale_ok_2025_surplus_list": {
+      "availability": {
+        "historical": 3
+      },
+      "categories": {
+        "furniture": 2,
+        "science_shop_lab": 1
+      },
+      "rows_excluded": 52,
+      "rows_extracted": 55,
+      "rows_included": 3,
+      "status": "ok"
+    },
+    "olympia_sd_surplus_items": {
+      "availability": {
+        "historical": 8
+      },
+      "categories": {
+        "computers_it": 1,
+        "facility_kitchen_hvac": 6,
+        "science_shop_lab": 1
+      },
+      "rows_excluded": 13,
+      "rows_extracted": 21,
+      "rows_included": 8,
+      "status": "ok"
+    }
+  },
+  "datasets_validation": {
+    "errors": [],
+    "ok": true
+  },
+  "demand": {
+    "by_category": {
+      "computers_it": 1115,
+      "other": 1213
+    },
+    "by_state": {
+      "OK": 1676,
+      "WA": 652
+    },
+    "by_status": {
+      "historical": 2105,
+      "outstanding_per_source": 223
+    },
+    "comparable_by_status": {
+      "historical": 1010,
+      "outstanding_per_source": 105
+    },
+    "exclusion_reasons": {
+      "applicant_not_school_or_district": 69,
+      "form_not_certified": 53,
+      "invalid_quantity": 3,
+      "not_equipment_service_type": 3239,
+      "quantity_not_stated": 1,
+      "unit_not_each": 484
+    },
+    "inventory_comparable": 1115,
+    "total_excluded": 3849,
+    "total_included": 2328,
+    "with_leaid": 1702,
+    "with_ncessch": 15
+  },
+  "exclusion_reasons": {
+    "accessory_or_supply": 6,
+    "category_out_of_scope": 244,
+    "mixed_or_unspecified_lot": 8,
+    "no_description": 1,
+    "no_quantity": 49,
+    "not_surplus_destination": 30,
+    "not_working_or_broken": 16,
+    "toy_or_game": 11
+  },
+  "schools": {
+    "by_school_status": {
+      "Closed": 28,
+      "Future": 1,
+      "Inactive": 1,
+      "New": 21,
+      "Open": 4303
+    },
+    "by_state": {
+      "OK": 1788,
+      "WA": 2566
+    },
+    "data_year": [
+      2024
+    ],
+    "surplus_district_schools": {
+      "Eastmont School District 206": 12,
+      "Hilldale Public Schools": 3,
+      "Olympia School District": 20
+    },
+    "total": 4354
+  },
+  "total_excluded": 365,
+  "total_included": 122,
+  "validation": {
+    "errors": [],
+    "ok": true,
+    "warnings": []
+  }
+}

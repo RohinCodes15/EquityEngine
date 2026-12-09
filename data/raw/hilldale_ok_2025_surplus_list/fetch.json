@@ -1,0 +1,14 @@
+{
+  "content_type": "application/pdf",
+  "error": null,
+  "final_url": "https://www.hilldale.k12.ok.us/vimages/shared/vnews/stories/62f3bc1079c76/2025%20SURPLUS%20LIST.pdf",
+  "http_status": 200,
+  "raw_file": "data/raw/hilldale_ok_2025_surplus_list/2025-surplus-list.pdf",
+  "retrieved_at": "2026-12-09T00:49:17Z",
+  "robots_allowed": true,
+  "robots_note": "robots.txt parsed with project User-Agent",
+  "sha256": "41790375d6f66cebcf68e92ab1c654916f1f97742a6e5c08bafaeae4df88f22e",
+  "size": 379104,
+  "source_id": "hilldale_ok_2025_surplus_list",
+  "source_url": "https://www.hilldale.k12.ok.us/vimages/shared/vnews/stories/62f3bc1079c76/2025%20SURPLUS%20LIST.pdf"
+}

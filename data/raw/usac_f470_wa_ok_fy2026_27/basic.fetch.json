@@ -1,0 +1,14 @@
+{
+  "content_type": "application/json;charset=utf-8",
+  "error": null,
+  "final_url": "https://opendata.usac.org/resource/jp7a-89nd.json",
+  "http_status": 200,
+  "raw_file": "data/raw/usac_f470_wa_ok_fy2026_27/basic.json",
+  "retrieved_at": "2026-12-09T01:32:19Z",
+  "robots_allowed": true,
+  "robots_note": "robots.txt parsed with project User-Agent",
+  "sha256": "8ddad238f6a456ffea60ff87df3aa954aec6bc8782201e342b3d6ef12fc6e1b7",
+  "size": 1029562,
+  "source_id": "usac_f470_wa_ok_fy2026_27",
+  "source_url": "https://opendata.usac.org/resource/jp7a-89nd.json?%24query=select%20application_number%2C%20f470_status%2C%20funding_year%2C%20allowable_contract_date%2C%20certified_datetime%2C%20f470_number%2C%20ben%2C%20billed_entity_name%2C%20organization_type%2C%20applicant_type%2C%20billed_entity_city%2C%20billed_entity_state%2C%20billed_entity_zip%2C%20latitude%2C%20longitude%2C%20number_of_eligible_entities%20where%20billed_entity_state%20in%20%28%27WA%27%2C%20%27OK%27%29%20and%20funding_year%20in%20%28%272026%27%2C%20%272027%27%29%20order%20by%20application_number%20limit%2050000"
+}

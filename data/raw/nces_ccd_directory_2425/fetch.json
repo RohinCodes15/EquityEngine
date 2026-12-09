@@ -1,0 +1,14 @@
+{
+  "content_type": "application/x-zip-compressed",
+  "error": null,
+  "final_url": "https://nces.ed.gov/ccd/Data/zip/ccd_sch_029_2425_w_1a_073025.zip",
+  "http_status": 200,
+  "raw_file": "data/raw/nces_ccd_directory_2425/ccd_sch_029_2425_w_1a_073025.zip",
+  "retrieved_at": "2026-12-09T01:17:22Z",
+  "robots_allowed": true,
+  "robots_note": "robots.txt parsed with project User-Agent",
+  "sha256": "39326da788aa322353d20ceaf8ad4baed26272502cd05b066cf6c594988b21ab",
+  "size": 13352819,
+  "source_id": "nces_ccd_directory_2425",
+  "source_url": "https://nces.ed.gov/ccd/Data/zip/ccd_sch_029_2425_w_1a_073025.zip"
+}

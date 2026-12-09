@@ -1,0 +1,14 @@
+{
+  "content_type": "application/json",
+  "error": null,
+  "final_url": "https://gsa-prod-ppms-attachments-prod.s3.amazonaws.com/auctions/active-auctions.json",
+  "http_status": 200,
+  "raw_file": "data/raw/gsa_auctions_active/auctions.json",
+  "retrieved_at": "2026-12-09T00:49:22Z",
+  "robots_allowed": true,
+  "robots_note": "robots.txt returned 404 (no rules; treated as allowed)",
+  "sha256": "b1ee576d1e5af1134495f4cfb4cf63c6b8ab244d9fdc753e9b879a429f13dcf2",
+  "size": 2909188,
+  "source_id": "gsa_auctions_active",
+  "source_url": "https://api.gsa.gov/assets/gsaauctions/v2/auctions?api_key=DEMO_KEY&format=JSON"
+}

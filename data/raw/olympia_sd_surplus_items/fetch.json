@@ -1,0 +1,14 @@
+{
+  "content_type": "text/html; charset=UTF-8",
+  "error": null,
+  "final_url": "https://osd.wednet.edu/surplus-items",
+  "http_status": 200,
+  "raw_file": "data/raw/olympia_sd_surplus_items/surplus-items.html",
+  "retrieved_at": "2026-12-09T00:49:15Z",
+  "robots_allowed": true,
+  "robots_note": "robots.txt parsed with project User-Agent",
+  "sha256": "69d255612004910707dbcbd6acdd746acc64895747c42cbd11335afc80b6e43d",
+  "size": 261839,
+  "source_id": "olympia_sd_surplus_items",
+  "source_url": "https://osd.wednet.edu/surplus-items"
+}

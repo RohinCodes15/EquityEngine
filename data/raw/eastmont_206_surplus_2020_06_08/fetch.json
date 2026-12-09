@@ -1,0 +1,14 @@
+{
+  "content_type": "application/pdf",
+  "error": null,
+  "final_url": "https://campussuite-storage.s3.amazonaws.com/prod/1559004/09fb763a-5338-11ea-b060-0aea9e0fab47/2114567/e811d85e-aee3-11ea-a97f-12040079794f/file/June%208-Surplus%20Memo%20and%20Lists.pdf",
+  "http_status": 200,
+  "raw_file": "data/raw/eastmont_206_surplus_2020_06_08/june-8-surplus-memo-and-lists.pdf",
+  "retrieved_at": "2026-12-09T00:49:19Z",
+  "robots_allowed": true,
+  "robots_note": "robots.txt returned 404 (no rules; treated as allowed)",
+  "sha256": "c6ff32e0619c6ce877a53321e25787cf6b360a40ee3c3fb80f4fd8901e8fb04a",
+  "size": 628709,
+  "source_id": "eastmont_206_surplus_2020_06_08",
+  "source_url": "https://www.eastmont206.org/school-board/files/documents/Agendas%20and%20Minutes/2020/June%208-Surplus%20Memo%20and%20Lists.pdf"
+}

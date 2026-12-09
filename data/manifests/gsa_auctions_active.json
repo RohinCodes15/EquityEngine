@@ -1,0 +1,20 @@
+{
+  "availability_basis": "Per lot: current if aucEndDt is on/after retrieval date and auctionStatus is Active or Preview, else historical",
+  "bytes": 2909188,
+  "content_type": "application/json",
+  "error": null,
+  "extraction_method": "json: Results[]; quantity only from leading '(N)' in itemName",
+  "http_status": 200,
+  "notes": null,
+  "retrieved_at": "2026-12-09T00:49:22Z",
+  "robots_allowed": true,
+  "robots_note": "robots.txt returned 404 (no rules; treated as allowed)",
+  "rows_excluded": 14,
+  "rows_extracted": 46,
+  "rows_included": 32,
+  "sha256": "b1ee576d1e5af1134495f4cfb4cf63c6b8ab244d9fdc753e9b879a429f13dcf2",
+  "source_id": "gsa_auctions_active",
+  "source_url": "https://api.gsa.gov/assets/gsaauctions/v2/auctions?api_key=DEMO_KEY&format=JSON",
+  "status": "ok",
+  "terms_note": "Public GSA API (documented at gsa.github.io/auctions_api, DEMO_KEY permitted). api.gsa.gov robots.txt returned 404 (no rules). The API answers with a 303 to a signed S3 object whose host robots.txt returned 403; the redirect is the API's documented delivery path, so that host's robots could not be evaluated. Contact fields (contractOfficer, coEmail, coPhone) are deliberately not carried into outputs. Live data: re-downloads will differ."
+}
