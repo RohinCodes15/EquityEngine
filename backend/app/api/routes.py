@@ -24,3 +24,11 @@ def create_plan(request: PlanRequest) -> Result:
         raise HTTPException(status_code=422, detail=str(error)) from error
     except ModelInvalidError as error:
         raise HTTPException(status_code=500, detail=str(error)) from error
+
+
+@router.get("/demo")
+def demo() -> dict[str, object]:
+    """The real-data comparison the web app shows (first come, first served vs EquityEngine)."""
+    from app.demo import build_demo
+
+    return build_demo()

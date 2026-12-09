@@ -12,7 +12,7 @@ from app.optimization.loader import ROOT
 from app.optimization.sweeps import run_benchmark
 from app.optimization.sweeps.results import strip_runtime
 
-BASELINE_REPORT = ROOT / "reports" / "baseline_results.json"
+BASELINE_REPORT = ROOT / "docs" / "reports" / "baseline_results.json"
 BASELINE_REPORT_MD5 = "24b4715636856d250a60dba3ad48bd6d"
 
 
@@ -34,8 +34,8 @@ def out_paths(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> tuple[Path, Pa
 
 
 def test_real_output_paths_are_the_two_reports_files() -> None:
-    assert run_benchmark.JSON_PATH == ROOT / "reports" / "benchmark_results.json"
-    assert run_benchmark.MD_PATH == ROOT / "reports" / "benchmark_analysis.md"
+    assert run_benchmark.JSON_PATH == ROOT / "docs" / "reports" / "benchmark_results.json"
+    assert run_benchmark.MD_PATH == ROOT / "docs" / "reports" / "benchmark_analysis.md"
 
 
 def test_cli_writes_both_files_and_nothing_else(

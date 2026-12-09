@@ -225,15 +225,15 @@ def test_staged_stage_order_follows_default_priority() -> None:
     result = solve(prob)
 
     assert [s.name for s in result.stages] == [
-        "fairness",
         "fulfillment",
         "cost",
+        "fairness",
         "tiebreak_tier",
         "tiebreak_geography",
         "tiebreak_request_id",
     ]
     assert {s.status for s in result.stages} == {"OPTIMAL"}
-    assert result.priority == ("fairness", "fulfillment", "cost")
+    assert result.priority == ("fulfillment", "cost", "fairness")
 
 
 def test_priority_can_put_fulfillment_first() -> None:

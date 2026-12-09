@@ -12,7 +12,7 @@ def _by_entity(result: Result) -> dict[tuple[str, str], GroupFairness]:
 def test_staged_fairness_first_splits_one_lot_evenly() -> None:
     prob = two_entity_one_lot(lot_qty=10, each=10)
 
-    result = solve(prob)
+    result = solve(prob, SolveConfig(preset="fairness_first"))
 
     verify_result(prob, result)
     received = {d.entity_id: d.quantity for d in result.decisions}

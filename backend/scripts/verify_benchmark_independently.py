@@ -24,7 +24,7 @@ from app.optimization.baselines.synthetic import Regime, generate_problem
 from app.optimization.engine import solve
 from app.optimization.models import Problem, SolveConfig, Weights
 
-REPORT = Path(__file__).resolve().parents[2] / "reports" / "benchmark_results.json"
+REPORT = Path(__file__).resolve().parents[2] / "docs" / "reports" / "benchmark_results.json"
 BUDGET_POINT_BPS = 8_000
 SEED = 1
 BOOTSTRAP_SEED = 20_261_209

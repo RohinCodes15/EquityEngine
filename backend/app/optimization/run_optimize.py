@@ -20,7 +20,7 @@ from pydantic import ValidationError
 from app.optimization.engine import ModelInvalidError, solve
 from app.optimization.loader import ROOT, LoaderError, load_problem
 from app.optimization.model_builder import ModelTooLargeError
-from app.optimization.models import Objective, Scenario, SolveConfig, Weights
+from app.optimization.models import DEFAULT_PRIORITY, Objective, Scenario, SolveConfig, Weights
 from app.optimization.results import Result
 
 OUT_DIR = ROOT / "data" / "optimization"
@@ -91,7 +91,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         config = SolveConfig(
             scenario=args.scenario,
             mode=args.mode,
-            priority=parse_priority(args.priority),
+            priority=parse_priority(args.priority) if args.priority else DEFAULT_PRIORITY,
             weights=parse_weights(args.weights),
             floor_bps=args.floor_bps,
         )
